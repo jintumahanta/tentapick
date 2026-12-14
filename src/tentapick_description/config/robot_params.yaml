@@ -1,0 +1,111 @@
+joints:
+- joint_1
+- joint_2
+- joint_3
+- joint_4
+- joint_5
+- joint_6
+finger_joints:
+- finger1_joint1
+- finger1_joint2
+- finger1_joint3
+- finger2_joint1
+- finger2_joint2
+- finger2_joint3
+- finger3_joint1
+- finger3_joint2
+- finger3_joint3
+- finger4_joint1
+- finger4_joint2
+- finger4_joint3
+- finger5_joint1
+- finger5_joint2
+- finger5_joint3
+limits_deg:
+  joint_1:
+  - -170
+  - 170
+  joint_2:
+  - -90
+  - 100
+  joint_3:
+  - -90
+  - 70
+  joint_4:
+  - -180
+  - 180
+  joint_5:
+  - -60
+  - 110
+  joint_6:
+  - -180
+  - 180
+  finger1_joint1:
+  - 0
+  - 100
+  finger1_joint2:
+  - 0
+  - 90
+  finger1_joint3:
+  - 0
+  - 90
+  finger2_joint1:
+  - 0
+  - 100
+  finger2_joint2:
+  - 0
+  - 90
+  finger2_joint3:
+  - 0
+  - 90
+  finger3_joint1:
+  - 0
+  - 100
+  finger3_joint2:
+  - 0
+  - 90
+  finger3_joint3:
+  - 0
+  - 90
+  finger4_joint1:
+  - 0
+  - 100
+  finger4_joint2:
+  - 0
+  - 90
+  finger4_joint3:
+  - 0
+  - 90
+  finger5_joint1:
+  - 0
+  - 100
+  finger5_joint2:
+  - 0
+  - 90
+  finger5_joint3:
+  - 0
+  - 90
+z_j1: 0.142
+z_j2: 0.28
+a2: 0.28
+d4: 0.32
+fl: 0.095
+d6: 0.27
+tcp_finger: 0.261
+hinge_from_wrist: 0.21600000000000003
+camera:
+  origin_in_link5:
+  - 0.04424869740843873
+  - 0.0
+  - 0.07060901555559573
+  tilt_deg: 12.0
+  width: 640
+  height: 400
+  hfov_rad: 1.5184
+speeds_deg_s:
+- 60
+- 30
+- 50
+- 75
+- 90
+- 150

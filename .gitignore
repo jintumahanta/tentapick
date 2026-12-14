@@ -1,0 +1,12 @@
+# colcon
+build/
+install/
+log/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+# gesture app on Windows: its environment and the downloaded MediaPipe models
+.venv/
+*.task
+*.part

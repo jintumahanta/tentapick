@@ -1,0 +1,46 @@
+# ros2_control controllers for TentaPick (Gazebo: gz_ros2_control)
+controller_manager:
+  ros__parameters:
+    update_rate: 250
+    use_sim_time: true
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    hand_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+arm_controller:
+  ros__parameters:
+    joints: [joint_1, joint_2, joint_3, joint_4, joint_5, joint_6]
+    command_interfaces: [position]
+    state_interfaces: [position, velocity]
+    allow_partial_joints_goal: false
+    # a new trajectory starts from where the last one was heading, not from the measured position: the
+    # moves (and the targets follow mode streams 50 times a second) join without a jerk
+    interpolate_from_desired_state: true
+    # follow mode streams each target with the speed the arm should still have there (so it does not
+    # brake at every target). Jazzy's controller rejects that unless this is true; the planned moves
+    # end at rest anyway
+    allow_nonzero_velocity_at_trajectory_end: true
+    constraints:
+      stopped_velocity_tolerance: 0.05
+      goal_time: 2.0
+
+hand_controller:
+  ros__parameters:
+    joints: [finger1_joint1, finger1_joint2, finger1_joint3, finger2_joint1, finger2_joint2, finger2_joint3, finger3_joint1, finger3_joint2, finger3_joint3, finger4_joint1, finger4_joint2, finger4_joint3, finger5_joint1, finger5_joint2, finger5_joint3]
+    command_interfaces: [position]
+    state_interfaces: [position, velocity]
+    interpolate_from_desired_state: true
+    allow_nonzero_velocity_at_trajectory_end: true
+    # a finger that touches an object stops there (like the real tendon finger): no goal tolerance
+    constraints:
+      stopped_velocity_tolerance: 0.5
+      goal_time: 0.0
+
+# /joint_states at 50 Hz (simulation time) is plenty for planning and following; at the controller
+# manager's 250 Hz the brain and robot_state_publisher spent much of their CPU time on it
+joint_state_broadcaster:
+  ros__parameters:
+    update_rate: 50

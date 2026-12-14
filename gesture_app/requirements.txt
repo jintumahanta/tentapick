@@ -1,0 +1,4 @@
+mediapipe>=0.10.14
+# mediapipe 1.x brings opencv-contrib-python (which includes cv2): do not add opencv-python too
+opencv-contrib-python>=4.8
+numpy>=1.24

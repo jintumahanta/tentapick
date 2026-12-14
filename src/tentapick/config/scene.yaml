@@ -1,0 +1,40 @@
+# TentaPick test lab. Units: metres, degrees. The arm's base sits on the table top (z = 0) at the origin.
+# Every shelf is an open platform (legs + top board) so the hand can come down from above.
+# Shelves are placed at different heights AND distances, all inside the tool-down reach (0.13-0.59 m).
+world_name: pick_lab
+table: {size: [1.6, 1.6], thickness: 0.04}
+
+pick_area:                 # where the objects start (on the table, in front of the arm)
+  center: [0.41, 0.0]
+  size: [0.24, 0.44]       # x, y extent
+  min_spacing: 0.16        # the open hand is 30 cm wide: objects need some room around them
+
+shelves:
+  - {name: A, label: "low, near (left)",       azimuth: 70,   radius: 0.36, top: 0.04, size: [0.26, 0.36]}
+  - {name: B, label: "middle (right)",         azimuth: -70,  radius: 0.42, top: 0.14, size: [0.26, 0.36]}
+  - {name: C, label: "high (back left)",       azimuth: 140,  radius: 0.36, top: 0.24, size: [0.26, 0.36]}
+  - {name: D, label: "far, low (back right)",  azimuth: -140, radius: 0.50, top: 0.08, size: [0.26, 0.36]}
+board_thickness: 0.018
+rim_height: 0.015          # every shelf top is a tray with a 15 mm rim, so balls cannot roll off
+
+# where each shape goes in auto mode (you can override any object by pointing)
+sort_rules:
+  ball: C
+  can: B
+  box: A
+  small: D
+  unknown: D
+
+# object families used by the trial runner: sizes are drawn uniformly from the ranges
+objects:
+  ball:  {diameter: [0.060, 0.075], mass: [0.06, 0.20], colors: [[0.90, 0.45, 0.10], [0.85, 0.15, 0.15], [0.95, 0.80, 0.15]]}
+  can:   {diameter: [0.058, 0.068], height: [0.085, 0.110], mass: [0.10, 0.30], colors: [[0.75, 0.75, 0.80], [0.20, 0.45, 0.80]]}
+  box:   {size_x: [0.050, 0.075], size_y: [0.040, 0.060], height: [0.040, 0.065], mass: [0.05, 0.25], colors: [[0.78, 0.62, 0.40], [0.30, 0.65, 0.35]]}
+  small: {size: [0.024, 0.034], mass: [0.01, 0.04], colors: [[0.55, 0.30, 0.70], [0.20, 0.20, 0.25]]}
+
+grasp:
+  suction_shapes: [box, small, can, ball]   # cup goes on every object
+  finger_shapes: [ball, can, box]          # fingers also close round these
+  approach_height: 0.07                    # straight-line approach / retreat above a pick or place
+  tilts: [0, 20, 35, 50]                   # tool tilt from vertical (deg, leaning outward) tried in this order
+  place_clearance: 0.012                   # object bottom stops this far above the shelf top
