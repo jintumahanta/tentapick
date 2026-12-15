@@ -1,0 +1,21 @@
+objects: obj_0 ball, obj_1 can, obj_2 box | 3 objects in the pick area: ball, can, box
+palm right -> turns right                    OK   change (deg, m, m) = [-29.718  -0.      0.   ]
+palm left -> turns left                      OK   change (deg, m, m) = [29.48  0.    0.  ]
+palm up -> up                                OK   change (deg, m, m) = [0.    0.    0.096]
+palm down -> down                            OK   change (deg, m, m) = [ 0.    -0.    -0.095]
+hand away from the screen -> reaches out     OK   change (deg, m, m) = [ 0.     0.096 -0.   ]
+hand towards the screen -> folds in          OK   change (deg, m, m) = [-0.    -0.097 -0.   ]
+steady stick -> steady speed (no stop-and-go) OK   base joint speed 0.424 rad/s, min 0.313, samples below half 0 of 105, p99 accel 4.73 rad/s2
+fingers close with the hand                  OK   0.78 s (wall clock)
+fingers open straight after                  OK   0.71 s (wall clock)
+closed fingers do not overlap                OK   smallest gap between fingers 5.1 mm (Gazebo joint angles)
+   grabbing obj_1 (can), for shelf B
+steered over the can, hint says close        OK   hint 'close your hand: the can is between the fingers', cup at [ 0.487 -0.109  0.121], object at [ 0.487 -0.109  0.049]
+closed hand holds it                         OK   joy_state holding='can'
+lifts with the hand                          OK   object height 0.049 -> 0.150 m
+hand lost for 1 s: still holding             OK   holding='can'
+carried over shelf B                         OK   over='B' (centre reached: True)
+opened over B -> it lies on B                OK   object at [ 0.141 -0.397  0.189] (B)
+turning into a shelf: goes up over it        OK   turned 165 deg, height 0.13 -> 0.29 m
+FOLLOW CHECK: 17/17 passed
+SMOOTHNESS {"median": 0.424047957266811, "min": 0.31251581128084016, "dips": 0, "n": 105, "p99acc": 4.725947224111067}

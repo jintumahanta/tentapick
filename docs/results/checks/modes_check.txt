@@ -1,0 +1,8 @@
+round 0: P during auto stops auto              OK   auto job ended after 0.05 s, arm still after 0.25 s (wall clock)
+round 0: point request taken the first time    OK   acknowledged after 0.05 s
+round 0: ball -> C, on the shelf               OK   arm moving after 0.7 s, done after 41.4 s, object on C
+round 1: P during auto stops auto              OK   auto job ended after 0.1 s, arm still after 0.3 s (wall clock)
+round 1: point request taken the first time    OK   acknowledged after 0.05 s
+round 1: ball -> C, on the shelf               OK   arm moving after 0.7 s, done after 41.4 s, object on C
+S during auto stops at once                    OK   job ended after 0.05 s, arm still after 0.0 s
+MODES CHECK: 7/7 passed

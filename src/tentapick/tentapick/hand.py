@@ -2,7 +2,7 @@
 Hand model used by the controller and the simulation.
 
 The real hand has one motor: a closure value c (0 = open, 1 = fully closed) is a tendon pull. In free air
-the base joints move first, then the middle, then the tips (see docs/DESIGN.pdf, section 6.4). In Gazebo each
+the base joints move first, then the middle, then the tips (see docs/design/DESIGN.pdf, section 6.4). In Gazebo each
 finger joint is position-controlled with a small effort limit, so a finger that touches stops there,
 like the real tendon finger.
 

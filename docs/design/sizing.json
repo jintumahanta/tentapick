@@ -1,0 +1,293 @@
+{
+  "payload_kg": 0.5,
+  "payload_x_from_wrist_m": 0.261,
+  "joints": [
+    {
+      "joint": "joint_1",
+      "gravity_Nm": 0.0,
+      "dynamic_Nm": 5.355,
+      "peak_Nm": 5.355,
+      "speed_dps": 60.0,
+      "accel_dps2": 120.0,
+      "actuator": "NEMA 23 integrated closed-loop stepper 1.2 N.m (4.0 A, 0.45 ohm, 1.3 mH), CAN + CSF-20-50 strain-wave gear (direct)",
+      "ratio": 50.0,
+      "motor_rpm": 500,
+      "motor_torque_needed_Nm": 0.158,
+      "pullout_at_speed_Nm": 0.642,
+      "motor_margin": 4.07,
+      "gear_rated_Nm": 43.0,
+      "gear_rep_peak_Nm": 56.0,
+      "gear_rated_margin": null,
+      "gear_peak_margin": 10.46,
+      "motor_max_into_gear_Nm": 40.7,
+      "ok": true
+    },
+    {
+      "joint": "joint_2",
+      "gravity_Nm": 24.474,
+      "dynamic_Nm": 6.232,
+      "peak_Nm": 28.755,
+      "speed_dps": 30.0,
+      "accel_dps2": 60.0,
+      "actuator": "NEMA 23 integrated closed-loop stepper 1.2 N.m (4.0 A, 0.45 ohm, 1.3 mH), CAN + HTD-3M 20:40 (2:1) belt + CSF-20-50 strain-wave gear",
+      "ratio": 100.0,
+      "motor_rpm": 500,
+      "motor_torque_needed_Nm": 0.423,
+      "pullout_at_speed_Nm": 0.642,
+      "motor_margin": 1.52,
+      "gear_rated_Nm": 43.0,
+      "gear_rep_peak_Nm": 56.0,
+      "gear_rated_margin": 1.76,
+      "gear_peak_margin": 1.95,
+      "motor_max_into_gear_Nm": 81.5,
+      "ok": true,
+      "brake_Nm": 0.5,
+      "brake_hold_Nm": 50.0,
+      "brake_margin": 2.0,
+      "brake_stop_torque_Nm": 71.4,
+      "brake_stop_vs_momentary": 1.37
+    },
+    {
+      "joint": "joint_3",
+      "gravity_Nm": 9.857,
+      "dynamic_Nm": 3.891,
+      "peak_Nm": 12.486,
+      "speed_dps": 50.0,
+      "accel_dps2": 100.0,
+      "actuator": "NEMA 23 integrated closed-loop stepper 1.2 N.m (4.0 A, 0.45 ohm, 1.3 mH), CAN + HTD-3M 30:30 (1:1) belt + CSF-20-50 strain-wave gear",
+      "ratio": 50.0,
+      "motor_rpm": 417,
+      "motor_torque_needed_Nm": 0.368,
+      "pullout_at_speed_Nm": 0.84,
+      "motor_margin": 2.28,
+      "gear_rated_Nm": 43.0,
+      "gear_rep_peak_Nm": 56.0,
+      "gear_rated_margin": 4.36,
+      "gear_peak_margin": 4.49,
+      "motor_max_into_gear_Nm": 40.7,
+      "ok": true,
+      "brake_Nm": 1.0,
+      "brake_hold_Nm": 50.0,
+      "brake_margin": 5.1,
+      "brake_stop_torque_Nm": 71.4,
+      "brake_stop_vs_momentary": 1.37
+    },
+    {
+      "joint": "joint_4",
+      "gravity_Nm": 2.826,
+      "dynamic_Nm": 1.196,
+      "peak_Nm": 3.619,
+      "speed_dps": 75.0,
+      "accel_dps2": 180.0,
+      "actuator": "Feetech STS3250 + GT2 20:80 belt (4:1)",
+      "rated_Nm": 5.97,
+      "stall_Nm": 18.62,
+      "hold_margin": 2.11,
+      "peak_vs_half_stall": 2.57,
+      "noload_dps": 112.5,
+      "speed_ok": true,
+      "ok": true
+    },
+    {
+      "joint": "joint_5",
+      "gravity_Nm": 2.823,
+      "dynamic_Nm": 1.412,
+      "peak_Nm": 3.721,
+      "speed_dps": 90.0,
+      "accel_dps2": 270.0,
+      "actuator": "Feetech STS3250 + m0.8 20:60 spur gears (3:1)",
+      "rated_Nm": 4.57,
+      "stall_Nm": 14.26,
+      "hold_margin": 1.62,
+      "peak_vs_half_stall": 1.92,
+      "noload_dps": 150.0,
+      "speed_ok": true,
+      "ok": true
+    },
+    {
+      "joint": "joint_6",
+      "gravity_Nm": 0.021,
+      "dynamic_Nm": 0.054,
+      "peak_Nm": 0.073,
+      "speed_dps": 150.0,
+      "accel_dps2": 450.0,
+      "actuator": "Feetech STS3250, direct (1:1) through a jaw coupling",
+      "rated_Nm": 1.57,
+      "stall_Nm": 4.9,
+      "hold_margin": 74.81,
+      "peak_vs_half_stall": 33.77,
+      "noload_dps": 450.0,
+      "speed_ok": true,
+      "ok": true
+    }
+  ],
+  "worst_gravity_pose_deg": {
+    "joint_1": null,
+    "joint_2": [
+      19.4,
+      89.6,
+      -88.2,
+      122.1,
+      -0.3,
+      -44.2
+    ],
+    "joint_3": [
+      105.0,
+      72.1,
+      -74.0,
+      -76.1,
+      1.8,
+      -157.2
+    ],
+    "joint_4": [
+      0.0,
+      60.0,
+      -60.0,
+      90.0,
+      90.0,
+      0.0
+    ],
+    "joint_5": [
+      157.7,
+      32.1,
+      57.6,
+      106.4,
+      91.6,
+      -140.4
+    ],
+    "joint_6": [
+      59.4,
+      22.2,
+      42.8,
+      -89.5,
+      90.3,
+      -54.6
+    ]
+  },
+  "payload_limit_kg_at_worst_pose": {
+    "joint_1": null,
+    "joint_2": 2.16,
+    "joint_3": 5.06,
+    "joint_4": 1.38,
+    "joint_5": 0.95,
+    "joint_6": null
+  },
+  "mount": {
+    "max_overturning_moment_Nm": 31.5,
+    "static_part_Nm": 25.3,
+    "pose_deg": [
+      -119.0,
+      -90.0,
+      -86.0,
+      -58.0,
+      -0.0,
+      -84.0
+    ],
+    "bolt_tension_per_M8_N": 144.0,
+    "M8_preload_N": 13200.0,
+    "bolt_margin_vs_preload": 91.7,
+    "unbolted_restoring_Nm": 16.6,
+    "must_be_bolted": true,
+    "host_needs_Nm": 47.3,
+    "host_note": "a table or mobile robot carrying the arm must resist 47 N.m (1.5 x worst) about its tipping edge"
+  },
+  "j1_bearing": {
+    "axial_N": 147.0,
+    "moment_Nm": 31.5,
+    "note": "axial = moving mass x g x 1.3 (dynamic); moment = worst overturning moment"
+  },
+  "masses": {
+    "total_kg": 16.39892152610513,
+    "moving_kg": 11.029396065679528,
+    "gripper_kg": 0.830281861879801
+  },
+  "power": {
+    "loads": [
+      [
+        "joint_1 motor",
+        0.51,
+        0.33,
+        "24 V motion"
+      ],
+      [
+        "joint_2 motor",
+        1.3,
+        0.6,
+        "24 V motion"
+      ],
+      [
+        "joint_3 motor",
+        0.97,
+        0.49,
+        "24 V motion"
+      ],
+      [
+        "joint_4 servo",
+        0.62,
+        0.23,
+        "12 V servo rail"
+      ],
+      [
+        "joint_5 servo",
+        0.78,
+        0.29,
+        "12 V servo rail"
+      ],
+      [
+        "joint_6 servo",
+        0.2,
+        0.06,
+        "12 V servo rail"
+      ],
+      [
+        "hand servo (1.16 N.m at the 45 N grip setting)",
+        0.72,
+        0.22,
+        "12 V servo rail"
+      ],
+      [
+        "vacuum pump (about 1 A at 12 V)",
+        0.56,
+        0.22,
+        "12 V aux rail"
+      ],
+      [
+        "vent valve (about 0.25 A at 12 V)",
+        0.14,
+        0.02,
+        "12 V aux rail"
+      ],
+      [
+        "brakes J2 + J3 (2 x 6 W, released while moving)",
+        0.5,
+        0.5,
+        "24 V motion"
+      ],
+      [
+        "Teensy 4.1 + CAN + bus + LED ring (5 V, 4 W)",
+        0.19,
+        0.12,
+        "5 V logic"
+      ]
+    ],
+    "peak_24V_A": 6.5,
+    "average_24V_A": 3.1,
+    "rails_peak_A_at_24V": {
+      "24 V motion": 3.28,
+      "12 V servo rail": 2.32,
+      "12 V aux rail": 0.7,
+      "5 V logic": 0.19
+    },
+    "servo_rail_peak_12V_A": 4.2,
+    "psu": "24 V 10 A (240 W) external supply, or the host robot's 24 V battery bus",
+    "psu_margin_peak": 1.54
+  },
+  "assumptions": [
+    "payload 0.5 kg at the finger-grasp centre (261 mm past the wrist centre), 100 mm cube",
+    "joint speeds [60.0, 30.0, 50.0, 75.0, 90.0, 150.0] deg/s, accelerations [120.0, 60.0, 100.0, 180.0, 270.0, 450.0] deg/s^2",
+    "worst case = all joints at max acceleration in the worst direction at once (conservative)",
+    "stepper pull-out: R-L-back-EMF model at 24 V x 0.7; required margin 1.5",
+    "strain-wave efficiency 70 % forward and back (cold, low speed); belt 97 %",
+    "brake stop: power lost at full speed, the brake stops the motor; gear sees brake x ratio / efficiency"
+  ]
+}

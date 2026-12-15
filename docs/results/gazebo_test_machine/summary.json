@@ -1,0 +1,29 @@
+{
+  "objects": 23,
+  "classification_accuracy": 1.0,
+  "placement_success": 1.0,
+  "mean_trial_seconds": 146.57391304347826,
+  "trials_with_setup_problems": 0,
+  "by_shape": {
+    "ball": {
+      "n": 6,
+      "classified": 1.0,
+      "placed": 1.0
+    },
+    "box": {
+      "n": 6,
+      "classified": 1.0,
+      "placed": 1.0
+    },
+    "can": {
+      "n": 6,
+      "classified": 1.0,
+      "placed": 1.0
+    },
+    "small": {
+      "n": 5,
+      "classified": 1.0,
+      "placed": 1.0
+    }
+  }
+}

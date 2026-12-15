@@ -1,0 +1,1283 @@
+{
+  "total_mass_kg": 16.39892152610513,
+  "moving_arm_mass_kg": 11.029396065679528,
+  "gripper_mass_kg": 0.830281861879801,
+  "mass_by_group": {
+    "base": 2.3453710124256015,
+    "drive": 1.5609759518317246,
+    "actuator": 6.7444999999999995,
+    "electronics": 0.3,
+    "safety": 0.22,
+    "pneumatic": 0.28554847859125004,
+    "structure": 3.577457592018003,
+    "sensor": 0.065,
+    "gripper": 0.551839599599337,
+    "finger": 0.15822889163921403,
+    "allowance": 0.5900000000000001
+  },
+  "parts": {
+    "base_flange": {
+      "mass": 0.9831456000000004,
+      "volume_cm3": 364.12800000000016,
+      "group": "base",
+      "link": "base",
+      "note": "12 mm mounting flange: 4 x M8 on a 170 mm circle + 2 dowels; bolts to a table or a mobile robot"
+    },
+    "base_drum": {
+      "mass": 0.515132541,
+      "volume_cm3": 190.78983000000002,
+      "group": "base",
+      "link": "base",
+      "note": "Base drum 180 x 3 mm; houses the J1 drive and all the electronics"
+    },
+    "base_top": {
+      "mass": 0.7316021847456006,
+      "volume_cm3": 270.9637721280002,
+      "group": "base",
+      "link": "base",
+      "note": "13 mm top plate holding the J1 crossed-roller bearing; RGB status ring"
+    },
+    "j1_bearing_outer": {
+      "mass": 0.17415444800000016,
+      "volume_cm3": 22.18528000000002,
+      "group": "drive",
+      "link": "base",
+      "note": "J1 crossed-roller bearing 50 x 80 x 13 (outer race): carries the whole arm's tipping moment"
+    },
+    "j1_strainwave": {
+      "mass": 0.6,
+      "volume_cm3": 105.90594847999999,
+      "group": "actuator",
+      "link": "base",
+      "note": "J1 strain-wave (harmonic) gear CSF-20-50 class: 50:1, zero backlash, 43 N.m rated / 56 N.m repeated peak"
+    },
+    "j1_motor_adapter": {
+      "mass": 0.11549068668000012,
+      "volume_cm3": 42.774328400000044,
+      "group": "base",
+      "link": "base",
+      "note": "Motor adapter plate on four standoffs"
+    },
+    "j1_motor": {
+      "mass": 1.2,
+      "volume_cm3": 248.81116799999995,
+      "group": "actuator",
+      "link": "base",
+      "note": "J1: NEMA 23 1.2 N.m integrated closed-loop stepper (driver + 14-bit encoder on the back, CAN bus), no brake"
+    },
+    "power_board": {
+      "mass": 0.14999999999999997,
+      "volume_cm3": 30.443910959999986,
+      "group": "electronics",
+      "link": "base",
+      "note": "Power board: input protection, fuses, 24 V motion rail, 24->12 V 8 A (servos), 24->12 V 3 A (pump/valve), 24->5 V 3 A (logic)"
+    },
+    "controller_board": {
+      "mass": 0.1,
+      "volume_cm3": 15.489599999999964,
+      "group": "electronics",
+      "link": "base",
+      "note": "Controller: Teensy 4.1, CAN transceiver (3 joint motors), servo-bus transceiver (4 servos), MOSFETs (brakes, pump, valve), vacuum sensor, USB 3 hub (one cable to the host)"
+    },
+    "safety_relay": {
+      "mass": 0.12000000000000001,
+      "volume_cm3": 32.38399999999999,
+      "group": "safety",
+      "link": "base",
+      "note": "Dual-channel E-stop safety relay"
+    },
+    "motion_contactor": {
+      "mass": 0.09999999999999999,
+      "volume_cm3": 20.000000000000007,
+      "group": "safety",
+      "link": "base",
+      "note": "24 V power relay switching the motion rail (opened by the safety relay)"
+    },
+    "vacuum_pump": {
+      "mass": 0.22,
+      "volume_cm3": 51.01373039999999,
+      "group": "pneumatic",
+      "link": "base",
+      "note": "12 V diaphragm vacuum pump, about -80 kPa"
+    },
+    "vacuum_valve": {
+      "mass": 0.060000000000000005,
+      "volume_cm3": 10.159999999999991,
+      "group": "pneumatic",
+      "link": "base",
+      "note": "3-way vent valve + vacuum sensor"
+    },
+    "connectors": {
+      "mass": 0.05,
+      "volume_cm3": 9.394754560000008,
+      "group": "electronics",
+      "link": "base",
+      "note": "Back panel: XT60 24 V in, M12 E-stop loop, USB-C to the host computer"
+    },
+    "j1_output_hub": {
+      "mass": 0.4716670711769998,
+      "volume_cm3": 60.08497721999997,
+      "group": "drive",
+      "link": "link_1",
+      "note": "J1 output: strain-wave flexspline + hub through the bearing"
+    },
+    "j1_bearing_inner": {
+      "mass": 0.1173167825602501,
+      "volume_cm3": 14.944813065000012,
+      "group": "drive",
+      "link": "link_1",
+      "note": "J1 crossed-roller bearing inner race"
+    },
+    "turret_plate": {
+      "mass": 0.5295662064000005,
+      "volume_cm3": 196.1356320000002,
+      "group": "structure",
+      "link": "link_1",
+      "note": "12 mm turret plate"
+    },
+    "shoulder_yoke": {
+      "mass": 0.8433317524500006,
+      "volume_cm3": 312.34509350000025,
+      "group": "structure",
+      "link": "link_1",
+      "note": "Two 10 mm side plates of the shoulder"
+    },
+    "j2_motor": {
+      "mass": 1.5000000000000002,
+      "volume_cm3": 311.1022785199999,
+      "group": "actuator",
+      "link": "link_1",
+      "note": "J2: NEMA 23 1.2 N.m integrated closed-loop stepper with 0.5 N.m power-off brake, CAN; sits inside the turret"
+    },
+    "j2_belt_drive": {
+      "mass": 0.0780630380583975,
+      "volume_cm3": 33.910920900949996,
+      "group": "drive",
+      "link": "link_1",
+      "note": "HTD-3M 20:40 belt (2:1), 12 mm: motor -> strain-wave input; J2 total 100:1 (the belt only carries motor torque)"
+    },
+    "j2_strainwave": {
+      "mass": 0.8500000000000001,
+      "volume_cm3": 126.07486,
+      "group": "actuator",
+      "link": "link_1",
+      "note": "J2 joint module: CSF-20-50 strain-wave set + crossed-roller output bearing in a 100 mm housing"
+    },
+    "j2_support_bearing": {
+      "mass": 0.03842556160000005,
+      "volume_cm3": 4.894976000000006,
+      "group": "drive",
+      "link": "link_1",
+      "note": "Floating support bearing 6900 (10 x 22 x 6) opposite the J2 module"
+    },
+    "j2_output_flange": {
+      "mass": 0.10084590796799997,
+      "volume_cm3": 12.846612479999996,
+      "group": "drive",
+      "link": "link_2",
+      "note": "J2 module output flange, bolted to the upper arm"
+    },
+    "j2_stub_axle": {
+      "mass": 0.04928010200000005,
+      "volume_cm3": 6.277720000000007,
+      "group": "drive",
+      "link": "link_2",
+      "note": "Stub axle into the support bearing"
+    },
+    "upper_arm_plates": {
+      "mass": 0.6212186317440007,
+      "volume_cm3": 230.08097472000026,
+      "group": "structure",
+      "link": "link_2",
+      "note": "Two 6 mm aluminium plates, 280 mm between axes"
+    },
+    "upper_arm_spacers": {
+      "mass": 0.09127622246400008,
+      "volume_cm3": 33.80600832000003,
+      "group": "structure",
+      "link": "link_2",
+      "note": "Spacers, kept out of the elbow's swing"
+    },
+    "j3_motor_bracket": {
+      "mass": 0.10081505808000005,
+      "volume_cm3": 37.33891040000002,
+      "group": "structure",
+      "link": "link_2",
+      "note": "J3 motor bracket (slotted: belt tension)"
+    },
+    "j3_motor": {
+      "mass": 1.4999999999999998,
+      "volume_cm3": 301.39740920000037,
+      "group": "actuator",
+      "link": "link_2",
+      "note": "J3: NEMA 23 1.2 N.m integrated closed-loop stepper with 1.0 N.m power-off brake, low on the upper arm"
+    },
+    "j3_belt_drive": {
+      "mass": 0.07786260307392,
+      "volume_cm3": 36.65827978080001,
+      "group": "drive",
+      "link": "link_2",
+      "note": "HTD-3M 30:30 belt, 12 mm, 290 mm centres: J3 motor -> elbow strain-wave input"
+    },
+    "j3_strainwave": {
+      "mass": 0.8499999999999999,
+      "volume_cm3": 71.70056928000007,
+      "group": "actuator",
+      "link": "link_2",
+      "note": "J3 joint module: same CSF-20-50 + crossed-roller module as J2 (one design, used three times)"
+    },
+    "j3_support_bearing": {
+      "mass": 0.023137328640000017,
+      "volume_cm3": 2.9474304000000022,
+      "group": "drive",
+      "link": "link_2",
+      "note": "Floating support bearing 6900 at the elbow"
+    },
+    "j3_output_flange": {
+      "mass": 0.08884774440000015,
+      "volume_cm3": 11.31818400000002,
+      "group": "drive",
+      "link": "link_3",
+      "note": "J3 module output flange"
+    },
+    "j3_stub_axle": {
+      "mass": 0.029582002800000038,
+      "volume_cm3": 3.768408000000005,
+      "group": "drive",
+      "link": "link_3",
+      "note": "Elbow stub axle"
+    },
+    "elbow_housing": {
+      "mass": 0.7053022317599998,
+      "volume_cm3": 261.22304879999996,
+      "group": "structure",
+      "link": "link_3",
+      "note": "Hollow elbow housing: J3 output on one side, forearm bearings in the nose, J4 servo in the pod"
+    },
+    "j4_bearings": {
+      "mass": 0.09525994405200011,
+      "volume_cm3": 12.135024720000015,
+      "group": "drive",
+      "link": "link_3",
+      "note": "Two 6808 bearings (40 x 52 x 7), 65 mm apart: they carry the forearm, not the servo"
+    },
+    "j4_servo": {
+      "mass": 0.085,
+      "volume_cm3": 40.241945446399974,
+      "group": "actuator",
+      "link": "link_3",
+      "note": "J4: Feetech STS3250 + GT2 20:80 belt (4:1) -> 6.0 N.m rated at the joint"
+    },
+    "j4_belt": {
+      "mass": 0.0016236678667250022,
+      "volume_cm3": 1.4118851015000018,
+      "group": "drive",
+      "link": "link_3",
+      "note": "GT2 6 mm belt"
+    },
+    "forearm_tube": {
+      "mass": 0.18995731200000018,
+      "volume_cm3": 70.35456000000006,
+      "group": "structure",
+      "link": "link_4",
+      "note": "40 x 2.5 mm forearm tube, rolls in the two elbow bearings (J4); cables run inside"
+    },
+    "j4_driven_pulley": {
+      "mass": 0.018234961056000018,
+      "volume_cm3": 6.753689280000006,
+      "group": "drive",
+      "link": "link_4",
+      "note": "GT2 80-tooth pulley clamped on the tube"
+    },
+    "wrist_fork": {
+      "mass": 0.2605021171200003,
+      "volume_cm3": 96.48226560000012,
+      "group": "structure",
+      "link": "link_4",
+      "note": "Wrist fork: two plates with the J5 bearings and a shelf for the J5 servo"
+    },
+    "j5_bearings": {
+      "mass": 0.016091733839999924,
+      "volume_cm3": 2.0499023999999904,
+      "group": "drive",
+      "link": "link_4",
+      "note": "Two 6800 bearings (10 x 19 x 5): the wrist hangs on these, not on the servo"
+    },
+    "j5_servo": {
+      "mass": 0.085,
+      "volume_cm3": 40.06336327680006,
+      "group": "actuator",
+      "link": "link_4",
+      "note": "J5: Feetech STS3250 + 20:60 spur gears (m 0.8) -> 4.5 N.m rated at the joint"
+    },
+    "j5_axles": {
+      "mass": 0.023426021025000042,
+      "volume_cm3": 2.9842065000000053,
+      "group": "drive",
+      "link": "link_5",
+      "note": "Wrist axles in the J5 bearings"
+    },
+    "j5_gear": {
+      "mass": 0.08021574070443152,
+      "volume_cm3": 10.21856569483204,
+      "group": "drive",
+      "link": "link_5",
+      "note": "60-tooth J5 gear on the wrist axle"
+    },
+    "wrist_housing": {
+      "mass": 0.21616545600000064,
+      "volume_cm3": 80.06128000000024,
+      "group": "structure",
+      "link": "link_5",
+      "note": "Wrist housing: J5 hub, two side walls around the J6 servo, nose with the J6 bearings"
+    },
+    "j6_bearings": {
+      "mass": 0.021599004960000036,
+      "volume_cm3": 2.751465600000005,
+      "group": "drive",
+      "link": "link_5",
+      "note": "Two 6802 bearings (15 x 24 x 5) carry the tool flange and the gripper"
+    },
+    "j6_servo": {
+      "mass": 0.0745,
+      "volume_cm3": 39.10703999999982,
+      "group": "actuator",
+      "link": "link_5",
+      "note": "J6: Feetech STS3250 on the tool axis, through a jaw coupling (torque only)"
+    },
+    "wrist_camera": {
+      "mass": 0.065,
+      "volume_cm3": 44.20431872303374,
+      "group": "sensor",
+      "link": "link_5",
+      "note": "Intel RealSense D405 (42 x 42 x 23 mm, 60 g, 7-50 cm) on the wrist, tilted 12 deg down"
+    },
+    "j6_output": {
+      "mass": 0.055342288049999855,
+      "volume_cm3": 7.049972999999981,
+      "group": "drive",
+      "link": "link_6",
+      "note": "Servo horn -> jaw coupling -> 15 mm shaft in the two bearings"
+    },
+    "tool_flange": {
+      "mass": 0.019322604000000035,
+      "volume_cm3": 7.156520000000012,
+      "group": "structure",
+      "link": "link_6",
+      "note": "ISO 9409-1-31.5-4-M5 tool flange (4 x M5 on a 31.5 mm circle + dowel): any gripper can be fitted"
+    },
+    "gripper_adapter": {
+      "mass": 0.04582960560000008,
+      "volume_cm3": 16.97392800000003,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "Adapter plate bolted to the tool flange"
+    },
+    "gripper_housing": {
+      "mass": 0.07681435488000005,
+      "volume_cm3": 60.48374400000004,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "Printed PETG housing, lower half + back wall"
+    },
+    "gripper_cover": {
+      "mass": 0.04272451825920003,
+      "volume_cm3": 33.64135296000003,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "Removable top cover (hide it to see the tendon drive)"
+    },
+    "servo_mount": {
+      "mass": 0.025972293681000014,
+      "volume_cm3": 9.619368030000006,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "Servo plate + outboard bearing bracket: the spool shaft is held on both sides"
+    },
+    "gripper_servo": {
+      "mass": 0.0745,
+      "volume_cm3": 36.67949999999986,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "Hand drive: Feetech STS3250 (torque-limited position mode = grip-force setting)"
+    },
+    "spool": {
+      "mass": 0.003635593236000006,
+      "volume_cm3": 0.8068914600000013,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "8 mm spool (9 mm at the cable centre) on the servo spline; shaft carried by an MR84 bearing on the far side, so the servo bearing sees no bending"
+    },
+    "guide_rods": {
+      "mass": 0.01599093230399943,
+      "volume_cm3": 2.0370614399999276,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "Three 3 mm guide rods for the carriage"
+    },
+    "tendon_carriage": {
+      "mass": 0.07176441821846413,
+      "volume_cm3": 26.796614030400043,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "Tendon carriage on three 11 mm polymer bushings; the cable clamps to its centre boss, so it is pulled on the axis"
+    },
+    "hand_cable": {
+      "mass": 0.00013902855139500062,
+      "volume_cm3": 0.14332840350000065,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "1.2 mm Dyneema cable: spool -> carriage centre, straight along the tool axis (1:1)"
+    },
+    "series_springs": {
+      "mass": 0.001709951740411625,
+      "volume_cm3": 0.21782824718619423,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "Five extension springs (0.7 mm wire, 14 coils, 1.36 N/mm, Dyneema tether inside): each finger stops on its own when it touches"
+    },
+    "tendons_palm": {
+      "mass": 8.340245044060406e-05,
+      "volume_cm3": 0.08598190767072583,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "Tendons from the springs through the palm and round the base pulleys"
+    },
+    "palm": {
+      "mass": 0.16159172101824862,
+      "volume_cm3": 60.98040214439629,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "8 mm palm: five finger clevises with extension stops, base pulleys, tendon holes, cup bushing"
+    },
+    "palm_vacuum_port": {
+      "mass": 0.005548478591250006,
+      "volume_cm3": 3.7132314975000034,
+      "group": "pneumatic",
+      "link": "link_6",
+      "note": "Vacuum enters through a drilled channel in the palm (side port + 6 mm hose); the hose then runs back through the wrist in a loose spiral (J6 turns +-180 deg) and down the forearm tube to the pump in the base"
+    },
+    "suction_cup": {
+      "mass": 0.031083779660177488,
+      "volume_cm3": 18.153154700914357,
+      "group": "gripper",
+      "link": "link_6",
+      "note": "Spring-loaded cup cartridge (15 mm travel) + 4-fold 32 mm bellows cup (about 15 mm more): 30 mm of give in total"
+    },
+    "finger1_base": {
+      "mass": 0.012134657818571724,
+      "volume_cm3": 10.626345699377033,
+      "group": "finger",
+      "link": "f1_1",
+      "note": "Finger 1 base phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger1_springs1": {
+      "mass": 0.0007406275110425234,
+      "volume_cm3": 0.09434745363599023,
+      "group": "finger",
+      "link": "link_6",
+      "note": "Two torsion springs on joint 1 of finger 1: hold the finger open against its stop"
+    },
+    "finger1_middle": {
+      "mass": 0.009689575018999207,
+      "volume_cm3": 8.270949493120833,
+      "group": "finger",
+      "link": "f1_2",
+      "note": "Finger 1 middle phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger1_springs2": {
+      "mass": 0.0007627843144254085,
+      "volume_cm3": 0.09716997635992464,
+      "group": "finger",
+      "link": "f1_1",
+      "note": "Two torsion springs on joint 2 of finger 1: hold the finger open against its stop"
+    },
+    "finger1_tip": {
+      "mass": 0.007549683557784814,
+      "volume_cm3": 5.990766530334861,
+      "group": "finger",
+      "link": "f1_3",
+      "note": "Finger 1 tip phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger1_springs3": {
+      "mass": 0.0007603356210392036,
+      "volume_cm3": 0.09685804089671383,
+      "group": "finger",
+      "link": "f1_2",
+      "note": "Two torsion springs on joint 3 of finger 1: hold the finger open against its stop"
+    },
+    "finger2_base": {
+      "mass": 0.01220748719530666,
+      "volume_cm3": 10.698327762938822,
+      "group": "finger",
+      "link": "f2_1",
+      "note": "Finger 2 base phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger2_springs1": {
+      "mass": 0.0007469962710951164,
+      "volume_cm3": 0.09515876064905941,
+      "group": "finger",
+      "link": "link_6",
+      "note": "Two torsion springs on joint 1 of finger 2: hold the finger open against its stop"
+    },
+    "finger2_middle": {
+      "mass": 0.009672252827151768,
+      "volume_cm3": 8.254552738358523,
+      "group": "finger",
+      "link": "f2_2",
+      "note": "Finger 2 middle phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger2_springs2": {
+      "mass": 0.0007545057714515083,
+      "volume_cm3": 0.09611538489828132,
+      "group": "finger",
+      "link": "f2_1",
+      "note": "Two torsion springs on joint 2 of finger 2: hold the finger open against its stop"
+    },
+    "finger2_tip": {
+      "mass": 0.007530020181897772,
+      "volume_cm3": 5.972562100826572,
+      "group": "finger",
+      "link": "f2_3",
+      "note": "Finger 2 tip phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger2_springs3": {
+      "mass": 0.0007629295124994748,
+      "volume_cm3": 0.09718847292986942,
+      "group": "finger",
+      "link": "f2_2",
+      "note": "Two torsion springs on joint 3 of finger 2: hold the finger open against its stop"
+    },
+    "finger3_base": {
+      "mass": 0.01218191366758821,
+      "volume_cm3": 10.673124184911556,
+      "group": "finger",
+      "link": "f3_1",
+      "note": "Finger 3 base phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger3_springs1": {
+      "mass": 0.0007371009080950541,
+      "volume_cm3": 0.09389820485287315,
+      "group": "finger",
+      "link": "link_6",
+      "note": "Two torsion springs on joint 1 of finger 3: hold the finger open against its stop"
+    },
+    "finger3_middle": {
+      "mass": 0.009679727691557593,
+      "volume_cm3": 8.258594147139789,
+      "group": "finger",
+      "link": "f3_2",
+      "note": "Finger 3 middle phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger3_springs2": {
+      "mass": 0.0007622170481684646,
+      "volume_cm3": 0.09709771314247954,
+      "group": "finger",
+      "link": "f3_1",
+      "note": "Two torsion springs on joint 2 of finger 3: hold the finger open against its stop"
+    },
+    "finger3_tip": {
+      "mass": 0.007522619398692782,
+      "volume_cm3": 5.963554813035858,
+      "group": "finger",
+      "link": "f3_3",
+      "note": "Finger 3 tip phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger3_springs3": {
+      "mass": 0.000754745594933079,
+      "volume_cm3": 0.09614593566026484,
+      "group": "finger",
+      "link": "f3_2",
+      "note": "Two torsion springs on joint 3 of finger 3: hold the finger open against its stop"
+    },
+    "finger4_base": {
+      "mass": 0.012137504327328503,
+      "volume_cm3": 10.627303918417013,
+      "group": "finger",
+      "link": "f4_1",
+      "note": "Finger 4 base phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger4_springs1": {
+      "mass": 0.000741984938091901,
+      "volume_cm3": 0.09452037427922307,
+      "group": "finger",
+      "link": "link_6",
+      "note": "Two torsion springs on joint 1 of finger 4: hold the finger open against its stop"
+    },
+    "finger4_middle": {
+      "mass": 0.00964162625021838,
+      "volume_cm3": 8.22462662257565,
+      "group": "finger",
+      "link": "f4_2",
+      "note": "Finger 4 middle phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger4_springs2": {
+      "mass": 0.0007658239566269258,
+      "volume_cm3": 0.0975571919269969,
+      "group": "finger",
+      "link": "f4_1",
+      "note": "Two torsion springs on joint 2 of finger 4: hold the finger open against its stop"
+    },
+    "finger4_tip": {
+      "mass": 0.007560391850681334,
+      "volume_cm3": 6.001885930054984,
+      "group": "finger",
+      "link": "f4_3",
+      "note": "Finger 4 tip phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger4_springs3": {
+      "mass": 0.000766146002025002,
+      "volume_cm3": 0.0975982168184716,
+      "group": "finger",
+      "link": "f4_2",
+      "note": "Two torsion springs on joint 3 of finger 4: hold the finger open against its stop"
+    },
+    "finger5_base": {
+      "mass": 0.012210308357371786,
+      "volume_cm3": 10.702585352853388,
+      "group": "finger",
+      "link": "f5_1",
+      "note": "Finger 5 base phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger5_springs1": {
+      "mass": 0.0007482222711670393,
+      "volume_cm3": 0.09531493900217063,
+      "group": "finger",
+      "link": "link_6",
+      "note": "Two torsion springs on joint 1 of finger 5: hold the finger open against its stop"
+    },
+    "finger5_middle": {
+      "mass": 0.009648473122773728,
+      "volume_cm3": 8.230307633985287,
+      "group": "finger",
+      "link": "f5_2",
+      "note": "Finger 5 middle phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger5_springs2": {
+      "mass": 0.0007546510083661286,
+      "volume_cm3": 0.09613388641606734,
+      "group": "finger",
+      "link": "f5_1",
+      "note": "Two torsion springs on joint 2 of finger 5: hold the finger open against its stop"
+    },
+    "finger5_tip": {
+      "mass": 0.007546169134519048,
+      "volume_cm3": 5.985059931570154,
+      "group": "finger",
+      "link": "f5_3",
+      "note": "Finger 5 tip phalanx: PA12, silicone pads, 3 mm pin, POM pulley, tendon"
+    },
+    "finger5_springs3": {
+      "mass": 0.0007574105097439106,
+      "volume_cm3": 0.09648541525400135,
+      "group": "finger",
+      "link": "f5_2",
+      "note": "Two torsion springs on joint 3 of finger 5: hold the finger open against its stop"
+    },
+    "allowance_base": {
+      "mass": 0.25,
+      "volume_cm3": 0.0,
+      "group": "allowance",
+      "link": "base",
+      "note": "base wiring, connectors, screws"
+    },
+    "allowance_link_1": {
+      "mass": 0.08,
+      "volume_cm3": 0.0,
+      "group": "allowance",
+      "link": "link_1",
+      "note": "cable loop through J1"
+    },
+    "allowance_link_2": {
+      "mass": 0.1,
+      "volume_cm3": 0.0,
+      "group": "allowance",
+      "link": "link_2",
+      "note": "drag chain, motor cables"
+    },
+    "allowance_link_3": {
+      "mass": 0.05,
+      "volume_cm3": 0.0,
+      "group": "allowance",
+      "link": "link_3",
+      "note": "cables, screws"
+    },
+    "allowance_link_4": {
+      "mass": 0.05,
+      "volume_cm3": 0.0,
+      "group": "allowance",
+      "link": "link_4",
+      "note": "cables and hose inside the tube"
+    },
+    "allowance_link_5": {
+      "mass": 0.02,
+      "volume_cm3": 0.0,
+      "group": "allowance",
+      "link": "link_5",
+      "note": "camera cable, screws"
+    },
+    "allowance_link_6": {
+      "mass": 0.04,
+      "volume_cm3": 0.0,
+      "group": "allowance",
+      "link": "link_6",
+      "note": "screws, crimps, hose fittings"
+    }
+  },
+  "links": {
+    "base": {
+      "mass": 5.369525460425601,
+      "com_world": [
+        -3.355297616012472e-05,
+        0.00011355323591543842,
+        0.06664319479658022
+      ],
+      "inertia_about_com_world": [
+        [
+          0.01930354701977345,
+          2.0934621915167903e-05,
+          -0.00010831725824582719
+        ],
+        [
+          2.0934621915167903e-05,
+          0.020738400716104742,
+          4.553111322667674e-05
+        ],
+        [
+          -0.00010831725824582719,
+          4.553111322667674e-05,
+          0.017669528886087322
+        ]
+      ]
+    },
+    "link_1": {
+      "mass": 4.5083704122456485,
+      "com_world": [
+        -0.017092558533079612,
+        -0.014001168489767096,
+        0.2042724486155162
+      ],
+      "inertia_about_com_world": [
+        [
+          0.02383351571287593,
+          0.00043415852507948686,
+          -0.0009292887121010317
+        ],
+        [
+          0.00043415852507948686,
+          0.01954458979869622,
+          0.003632059820805472
+        ],
+        [
+          -0.0009292887121010317,
+          0.003632059820805472,
+          0.014179813543328784
+        ]
+      ]
+    },
+    "link_2": {
+      "mass": 3.5144358539699208,
+      "com_world": [
+        -2.2815841989457504e-05,
+        0.07358008242399129,
+        0.42492322198154325
+      ],
+      "inertia_about_com_world": [
+        [
+          0.04954543799918369,
+          -2.9722958672054667e-06,
+          1.3608805446160215e-05
+        ],
+        [
+          -2.9722958672054667e-06,
+          0.034240046494983245,
+          0.006322653695904276
+        ],
+        [
+          1.3608805446160215e-05,
+          0.006322653695904276,
+          0.017503390571494505
+        ]
+      ]
+    },
+    "link_3": {
+      "mass": 1.055615590878725,
+      "com_world": [
+        0.0038029813601948327,
+        0.002117296508568372,
+        0.543648885888469
+      ],
+      "inertia_about_com_world": [
+        [
+          0.0016709545676311958,
+          1.2007661652577818e-05,
+          -0.0005535319233175835
+        ],
+        [
+          1.2007661652577818e-05,
+          0.002694795083398771,
+          -3.589804454540492e-05
+        ],
+        [
+          -0.0005535319233175835,
+          -3.589804454540492e-05,
+          0.002116095565475125
+        ]
+      ]
+    },
+    "link_4": {
+      "mass": 0.6197861240160004,
+      "com_world": [
+        0.20467485984796707,
+        0.0005307875634057917,
+        0.5594435584596802
+      ],
+      "inertia_about_com_world": [
+        [
+          0.0004040183432366699,
+          -1.8676817006021053e-05,
+          2.233108194404106e-05
+        ],
+        [
+          -1.8676817006021053e-05,
+          0.005782061378060711,
+          -9.224393774416015e-07
+        ],
+        [
+          2.233108194404106e-05,
+          -9.224393774416015e-07,
+          0.005964888575927562
+        ]
+      ]
+    },
+    "link_5": {
+      "mass": 0.5009062226894323,
+      "com_world": [
+        0.34793901430658297,
+        0.003716407439909617,
+        0.5736783211719859
+      ],
+      "inertia_about_com_world": [
+        [
+          0.0004437185532012094,
+          5.088964937985084e-05,
+          -3.4034179374147595e-05
+        ],
+        [
+          5.088964937985084e-05,
+          0.0007195740583115175,
+          2.506982929150448e-05
+        ],
+        [
+          -3.4034179374147595e-05,
+          2.506982929150448e-05,
+          0.00047371350581048893
+        ]
+      ]
+    },
+    "link_6": {
+      "mass": 0.6757679021400786,
+      "com_world": [
+        0.47479163639421645,
+        -0.0027517910512998593,
+        0.5584339521464138
+      ],
+      "inertia_about_com_world": [
+        [
+          0.0005899859635897458,
+          -4.910398629017492e-05,
+          -1.900385555628784e-05
+        ],
+        [
+          -4.910398629017492e-05,
+          0.0019317262159106166,
+          -1.0102605317373705e-05
+        ],
+        [
+          -1.900385555628784e-05,
+          -1.0102605317373705e-05,
+          0.0019336935421958006
+        ]
+      ]
+    },
+    "f1_1": {
+      "mass": 0.01289744213299713,
+      "com_world": [
+        0.5502232186988364,
+        -1.7412592783429583e-05,
+        0.6225089557076213
+      ],
+      "inertia_about_com_world": [
+        [
+          3.125762354732993e-06,
+          1.1940525372892325e-09,
+          -1.6682358000674016e-06
+        ],
+        [
+          1.1940525372892325e-09,
+          4.02207077179275e-06,
+          1.1802140183116232e-09
+        ],
+        [
+          -1.6682358000674016e-06,
+          1.1802140183116232e-09,
+          1.7578278827680565e-06
+        ]
+      ]
+    },
+    "f1_2": {
+      "mass": 0.010449910640038414,
+      "com_world": [
+        0.5757532206357094,
+        1.8693026603885614e-05,
+        0.6590921759690563
+      ],
+      "inertia_about_com_world": [
+        [
+          1.9213507544919845e-06,
+          1.3174862359908905e-10,
+          -9.05158475773849e-07
+        ],
+        [
+          1.3174862359908905e-10,
+          2.2994683989817426e-06,
+          -2.528714868287489e-09
+        ],
+        [
+          -9.05158475773849e-07,
+          -2.528714868287489e-09,
+          1.1324297718708677e-06
+        ]
+      ]
+    },
+    "f1_3": {
+      "mass": 0.007549683557784814,
+      "com_world": [
+        0.5949020973399735,
+        -1.2272507941620685e-07,
+        0.6856875627649953
+      ],
+      "inertia_about_com_world": [
+        [
+          7.067553460075549e-07,
+          5.910962168975608e-10,
+          -2.8643588711572553e-07
+        ],
+        [
+          5.910962168975608e-10,
+          8.078091471766769e-07,
+          6.649514182280209e-10
+        ],
+        [
+          -2.8643588711572553e-07,
+          6.649514182280209e-10,
+          5.234992898821545e-07
+        ]
+      ]
+    },
+    "f2_1": {
+      "mass": 0.012961992966758167,
+      "com_world": [
+        0.5502238452144902,
+        -0.059395411284819566,
+        0.5792842466684187
+      ],
+      "inertia_about_com_world": [
+        [
+          3.1385233464124664e-06,
+          1.5918054286513395e-06,
+          -5.189639075889029e-07
+        ],
+        [
+          1.5918054286513395e-06,
+          1.979323069376731e-06,
+          6.711415984146588e-07
+        ],
+        [
+          -5.189639075889029e-07,
+          6.711415984146588e-07,
+          3.819571558597139e-06
+        ]
+      ]
+    },
+    "f2_2": {
+      "mass": 0.010435182339651242,
+      "com_world": [
+        0.575762661727072,
+        -0.09426828307480131,
+        0.5906294636517284
+      ],
+      "inertia_about_com_world": [
+        [
+          1.9164644756730737e-06,
+          8.584481692563136e-07,
+          -2.805415148375356e-07
+        ],
+        [
+          8.584481692563136e-07,
+          1.2453666123650832e-06,
+          3.4362811313036096e-07
+        ],
+        [
+          -2.805415148375356e-07,
+          3.4362811313036096e-07,
+          2.1819183891544462e-06
+        ]
+      ]
+    },
+    "f2_3": {
+      "mass": 0.007530020181897771,
+      "com_world": [
+        0.594904775516053,
+        -0.11955648714502821,
+        0.5988524279191795
+      ],
+      "inertia_about_com_world": [
+        [
+          7.056526545109303e-07,
+          2.7206376244196803e-07,
+          -8.746022514909692e-08
+        ],
+        [
+          2.7206376244196803e-07,
+          5.481272010882041e-07,
+          8.229278953007543e-08
+        ],
+        [
+          -8.746022514909692e-08,
+          8.229278953007543e-08,
+          7.802175538759325e-07
+        ]
+      ]
+    },
+    "f3_1": {
+      "mass": 0.01294413071575667,
+      "com_world": [
+        0.5502463304842009,
+        -0.036749749336064785,
+        0.5094367867887211
+      ],
+      "inertia_about_com_world": [
+        [
+          3.13573654431886e-06,
+          9.805843318379888e-07,
+          1.3486338455331358e-06
+        ],
+        [
+          9.805843318379888e-07,
+          3.240472480762318e-06,
+          -1.0811209089227358e-06
+        ],
+        [
+          1.3486338455331358e-06,
+          -1.0811209089227358e-06,
+          2.540897422117545e-06
+        ]
+      ]
+    },
+    "f3_2": {
+      "mass": 0.010434473286490673,
+      "com_world": [
+        0.5757346580069337,
+        -0.05826092706418249,
+        0.47984911635001476
+      ],
+      "inertia_about_com_world": [
+        [
+          1.9236960526928996e-06,
+          5.309307357717272e-07,
+          7.330930450836734e-07
+        ],
+        [
+          5.309307357717272e-07,
+          1.8967595398926127e-06,
+          -5.557233826526602e-07
+        ],
+        [
+          7.330930450836734e-07,
+          -5.557233826526602e-07,
+          1.534432369790015e-06
+        ]
+      ]
+    },
+    "f3_3": {
+      "mass": 0.007522619398692781,
+      "com_world": [
+        0.594883273690928,
+        -0.07389436850567582,
+        0.45831957723707306
+      ],
+      "inertia_about_com_world": [
+        [
+          7.047866720774653e-07,
+          1.6751628686497857e-07,
+          2.3146817522447862e-07
+        ],
+        [
+          1.6751628686497857e-07,
+          7.075838966033859e-07,
+          -1.3423317438870342e-07
+        ],
+        [
+          2.3146817522447862e-07,
+          -1.3423317438870342e-07,
+          6.204232551729795e-07
+        ]
+      ]
+    },
+    "f4_1": {
+      "mass": 0.012903328283955426,
+      "com_world": [
+        0.5502019319486051,
+        0.03670214789056968,
+        0.5095025833032129
+      ],
+      "inertia_about_com_world": [
+        [
+          3.1321994878675945e-06,
+          -9.82436196760895e-07,
+          1.3537700037168954e-06
+        ],
+        [
+          -9.82436196760895e-07,
+          3.249170199058408e-06,
+          1.0798382796361593e-06
+        ],
+        [
+          1.3537700037168954e-06,
+          1.0798382796361593e-06,
+          2.543209404692924e-06
+        ]
+      ]
+    },
+    "f4_2": {
+      "mass": 0.010407772252243385,
+      "com_world": [
+        0.5757745826217523,
+        0.058257707364511274,
+        0.47981250406048
+      ],
+      "inertia_about_com_world": [
+        [
+          1.915267539347098e-06,
+          -5.311392593586729e-07,
+          7.308595790713767e-07
+        ],
+        [
+          -5.311392593586729e-07,
+          1.8909441654986597e-06,
+          5.515697597303045e-07
+        ],
+        [
+          7.308595790713767e-07,
+          5.515697597303045e-07,
+          1.5346956447656455e-06
+        ]
+      ]
+    },
+    "f4_3": {
+      "mass": 0.007560391850681333,
+      "com_world": [
+        0.594873473958902,
+        0.07386833456643177,
+        0.45831730008233934
+      ],
+      "inertia_about_com_world": [
+        [
+          7.09335563549527e-07,
+          -1.6967412396651175e-07,
+          2.324361676316571e-07
+        ],
+        [
+          -1.6967412396651175e-07,
+          7.109358912986226e-07,
+          1.3598831424439443e-07
+        ],
+        [
+          2.324361676316571e-07,
+          1.3598831424439443e-07,
+          6.243948467778551e-07
+        ]
+      ]
+    },
+    "f5_1": {
+      "mass": 0.012964959365737914,
+      "com_world": [
+        0.5502035150848885,
+        0.05939976375900542,
+        0.5793135134424923
+      ],
+      "inertia_about_com_world": [
+        [
+          3.1362241130319825e-06,
+          -1.5899855252297e-06,
+          -5.158232660011995e-07
+        ],
+        [
+          -1.5899855252297e-06,
+          1.976858679600665e-06,
+          -6.691929739621009e-07
+        ],
+        [
+          -5.158232660011995e-07,
+          -6.691929739621009e-07,
+          3.815872232820854e-06
+        ]
+      ]
+    },
+    "f5_2": {
+      "mass": 0.010405883632517642,
+      "com_world": [
+        0.575770539550944,
+        0.09426169752131304,
+        0.5906286693353641
+      ],
+      "inertia_about_com_world": [
+        [
+          1.916204326566235e-06,
+          -8.6016996427178e-07,
+          -2.8065687094231606e-07
+        ],
+        [
+          -8.6016996427178e-07,
+          1.2443517950535166e-06,
+          -3.446088697458353e-07
+        ],
+        [
+          -2.8065687094231606e-07,
+          -3.446088697458353e-07,
+          2.1811100999485385e-06
+        ]
+      ]
+    },
+    "f5_3": {
+      "mass": 0.007546169134519049,
+      "com_world": [
+        0.5948661989310388,
+        0.11952268388176202,
+        0.5988372416865397
+      ],
+      "inertia_about_com_world": [
+        [
+          7.10650322681745e-07,
+          -2.7276206575215275e-07,
+          -8.915838665115939e-08
+        ],
+        [
+          -2.7276206575215275e-07,
+          5.505035014131432e-07,
+          -8.42195938877253e-08
+        ],
+        [
+          -8.915838665115939e-08,
+          -8.42195938877253e-08,
+          7.8252154596992e-07
+        ]
+      ]
+    }
+  },
+  "overlaps": [],
+  "below_board": [],
+  "n_bodies": 272,
+  "n_parts": 94
+}

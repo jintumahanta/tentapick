@@ -1,0 +1,21 @@
+trial 0: 3/3 on the right shelf (21 s of computing)
+trial 1: 3/3 on the right shelf (24 s of computing)
+trial 2: 4/4 on the right shelf (21 s of computing)
+trial 3: 4/4 on the right shelf (27 s of computing)
+trial 4: 3/3 on the right shelf (24 s of computing)
+trial 5: 3/3 on the right shelf (25 s of computing)
+trial 6: 4/4 on the right shelf (26 s of computing)
+trial 7: 4/4 on the right shelf (26 s of computing)
+trial 8: 3/3 on the right shelf (24 s of computing)
+trial 9: 4/4 on the right shelf (27 s of computing)
+{
+  "objects": 35,
+  "placement_success": 1.0,
+  "classification_accuracy": 1.0,
+  "by_shape": {
+    "ball": 1.0,
+    "box": 1.0,
+    "can": 1.0,
+    "small": 1.0
+  }
+}

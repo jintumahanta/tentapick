@@ -1,0 +1,1728 @@
+{
+  "components": 94,
+  "bodies": 272,
+  "rigid_groups": 17,
+  "joints": 21,
+  "joints_expected": 21,
+  "geometry_pass": 94,
+  "geometry_fail": 0,
+  "worst_volume_error_pct": 0.593,
+  "worst_com_error_mm": 1.066,
+  "interferences": 0,
+  "interference_pairs": [],
+  "posed_images": [
+    "ready",
+    "pick",
+    "grasp",
+    "stow"
+  ],
+  "exported": [
+    "TentaPick.step",
+    "TentaPick.f3d",
+    "home_iso.png",
+    "home_front.png",
+    "home_side.png",
+    "home_top.png",
+    "hand_closeup.png",
+    "hand_cover_off.png",
+    "pose_ready.png",
+    "pose_pick.png",
+    "pose_grasp.png",
+    "pose_stow.png"
+  ],
+  "warnings": [],
+  "parts": [
+    {
+      "part": "base_flange",
+      "fusion_volume_cm3": 363.6079,
+      "fusion_com_cm": [
+        -0.0,
+        0.0,
+        0.6
+      ],
+      "expected_volume_cm3": 364.128,
+      "expected_com_cm": [
+        0.0111,
+        -0.0031,
+        0.5983
+      ],
+      "volume_error_pct": 0.143,
+      "com_error_mm": 0.111,
+      "ok": true
+    },
+    {
+      "part": "base_drum",
+      "fusion_volume_cm3": 190.0406,
+      "fusion_com_cm": [
+        0.0795,
+        0.0087,
+        6.9799
+      ],
+      "expected_volume_cm3": 190.7898,
+      "expected_com_cm": [
+        0.1354,
+        -0.0979,
+        6.9945
+      ],
+      "volume_error_pct": 0.393,
+      "com_error_mm": 1.066,
+      "ok": true
+    },
+    {
+      "part": "base_top",
+      "fusion_volume_cm3": 270.2995,
+      "fusion_com_cm": [
+        -0.0,
+        -0.0,
+        13.3632
+      ],
+      "expected_volume_cm3": 270.9638,
+      "expected_com_cm": [
+        -0.0217,
+        0.0183,
+        13.3618
+      ],
+      "volume_error_pct": 0.245,
+      "com_error_mm": 0.217,
+      "ok": true
+    },
+    {
+      "part": "j1_bearing_outer",
+      "fusion_volume_cm3": 22.2071,
+      "fusion_com_cm": [
+        0.0,
+        0.0,
+        13.35
+      ],
+      "expected_volume_cm3": 22.1853,
+      "expected_com_cm": [
+        -0.0045,
+        -0.0161,
+        13.3497
+      ],
+      "volume_error_pct": 0.098,
+      "com_error_mm": 0.161,
+      "ok": true
+    },
+    {
+      "part": "j1_strainwave",
+      "fusion_volume_cm3": 106.0476,
+      "fusion_com_cm": [
+        -0.0,
+        -0.0,
+        11.451
+      ],
+      "expected_volume_cm3": 105.9059,
+      "expected_com_cm": [
+        -0.0078,
+        -0.0044,
+        11.4508
+      ],
+      "volume_error_pct": 0.134,
+      "com_error_mm": 0.078,
+      "ok": true
+    },
+    {
+      "part": "j1_motor_adapter",
+      "fusion_volume_cm3": 42.7706,
+      "fusion_com_cm": [
+        0.0,
+        0.0,
+        7.8829
+      ],
+      "expected_volume_cm3": 42.7743,
+      "expected_com_cm": [
+        0.0002,
+        -0.0034,
+        7.8838
+      ],
+      "volume_error_pct": 0.009,
+      "com_error_mm": 0.034,
+      "ok": true
+    },
+    {
+      "part": "j1_motor",
+      "fusion_volume_cm3": 248.809,
+      "fusion_com_cm": [
+        -0.0,
+        0.0,
+        5.4311
+      ],
+      "expected_volume_cm3": 248.8112,
+      "expected_com_cm": [
+        0.0029,
+        -0.0018,
+        5.4273
+      ],
+      "volume_error_pct": 0.001,
+      "com_error_mm": 0.038,
+      "ok": true
+    },
+    {
+      "part": "power_board",
+      "fusion_volume_cm3": 30.4472,
+      "fusion_com_cm": [
+        -0.1401,
+        5.519,
+        4.7713
+      ],
+      "expected_volume_cm3": 30.4439,
+      "expected_com_cm": [
+        -0.1408,
+        5.5189,
+        4.7693
+      ],
+      "volume_error_pct": 0.011,
+      "com_error_mm": 0.02,
+      "ok": true
+    },
+    {
+      "part": "controller_board",
+      "fusion_volume_cm3": 15.4896,
+      "fusion_com_cm": [
+        0.0174,
+        -5.2097,
+        5.3266
+      ],
+      "expected_volume_cm3": 15.4896,
+      "expected_com_cm": [
+        0.0181,
+        -5.2097,
+        5.3285
+      ],
+      "volume_error_pct": 0.0,
+      "com_error_mm": 0.019,
+      "ok": true
+    },
+    {
+      "part": "safety_relay",
+      "fusion_volume_cm3": 32.384,
+      "fusion_com_cm": [
+        -6.3,
+        -2.35,
+        4.8
+      ],
+      "expected_volume_cm3": 32.384,
+      "expected_com_cm": [
+        -6.3009,
+        -2.3475,
+        4.8021
+      ],
+      "volume_error_pct": 0.0,
+      "com_error_mm": 0.025,
+      "ok": true
+    },
+    {
+      "part": "motion_contactor",
+      "fusion_volume_cm3": 20.0,
+      "fusion_com_cm": [
+        -6.0,
+        2.25,
+        3.6
+      ],
+      "expected_volume_cm3": 20.0,
+      "expected_com_cm": [
+        -5.9986,
+        2.2471,
+        3.6025
+      ],
+      "volume_error_pct": 0.0,
+      "com_error_mm": 0.029,
+      "ok": true
+    },
+    {
+      "part": "vacuum_pump",
+      "fusion_volume_cm3": 51.0024,
+      "fusion_com_cm": [
+        6.2,
+        -0.4109,
+        3.9
+      ],
+      "expected_volume_cm3": 51.0137,
+      "expected_com_cm": [
+        6.2,
+        -0.4056,
+        3.9044
+      ],
+      "volume_error_pct": 0.022,
+      "com_error_mm": 0.053,
+      "ok": true
+    },
+    {
+      "part": "vacuum_valve",
+      "fusion_volume_cm3": 10.16,
+      "fusion_com_cm": [
+        6.2,
+        -0.1157,
+        7.7504
+      ],
+      "expected_volume_cm3": 10.16,
+      "expected_com_cm": [
+        6.1987,
+        -0.1157,
+        7.7507
+      ],
+      "volume_error_pct": 0.0,
+      "com_error_mm": 0.013,
+      "ok": true
+    },
+    {
+      "part": "connectors",
+      "fusion_volume_cm3": 9.3951,
+      "fusion_com_cm": [
+        -8.8296,
+        -0.8922,
+        3.8
+      ],
+      "expected_volume_cm3": 9.3948,
+      "expected_com_cm": [
+        -8.829,
+        -0.892,
+        3.8
+      ],
+      "volume_error_pct": 0.003,
+      "com_error_mm": 0.006,
+      "ok": true
+    },
+    {
+      "part": "j1_output_hub",
+      "fusion_volume_cm3": 60.0735,
+      "fusion_com_cm": [
+        -0.0,
+        -0.0,
+        12.3796
+      ],
+      "expected_volume_cm3": 60.085,
+      "expected_com_cm": [
+        -0.003,
+        0.0026,
+        12.379
+      ],
+      "volume_error_pct": 0.019,
+      "com_error_mm": 0.03,
+      "ok": true
+    },
+    {
+      "part": "j1_bearing_inner",
+      "fusion_volume_cm3": 14.9987,
+      "fusion_com_cm": [
+        -0.0,
+        -0.0,
+        13.35
+      ],
+      "expected_volume_cm3": 14.9448,
+      "expected_com_cm": [
+        0.0128,
+        0.0075,
+        13.3511
+      ],
+      "volume_error_pct": 0.361,
+      "com_error_mm": 0.128,
+      "ok": true
+    },
+    {
+      "part": "turret_plate",
+      "fusion_volume_cm3": 196.1713,
+      "fusion_com_cm": [
+        -0.0,
+        0.0,
+        14.8
+      ],
+      "expected_volume_cm3": 196.1356,
+      "expected_com_cm": [
+        -0.0039,
+        0.0113,
+        14.8008
+      ],
+      "volume_error_pct": 0.018,
+      "com_error_mm": 0.113,
+      "ok": true
+    },
+    {
+      "part": "shoulder_yoke",
+      "fusion_volume_cm3": 312.1756,
+      "fusion_com_cm": [
+        0.0275,
+        0.8874,
+        23.1658
+      ],
+      "expected_volume_cm3": 312.3451,
+      "expected_com_cm": [
+        0.0311,
+        0.8791,
+        23.1614
+      ],
+      "volume_error_pct": 0.054,
+      "com_error_mm": 0.083,
+      "ok": true
+    },
+    {
+      "part": "j2_motor",
+      "fusion_volume_cm3": 311.096,
+      "fusion_com_cm": [
+        -5.0,
+        -0.7993,
+        19.2
+      ],
+      "expected_volume_cm3": 311.1023,
+      "expected_com_cm": [
+        -4.9962,
+        -0.8007,
+        19.2008
+      ],
+      "volume_error_pct": 0.002,
+      "com_error_mm": 0.038,
+      "ok": true
+    },
+    {
+      "part": "j2_belt_drive",
+      "fusion_volume_cm3": 33.8887,
+      "fusion_com_cm": [
+        -1.1953,
+        -8.2879,
+        25.8962
+      ],
+      "expected_volume_cm3": 33.9109,
+      "expected_com_cm": [
+        -1.1884,
+        -8.2875,
+        25.9022
+      ],
+      "volume_error_pct": 0.065,
+      "com_error_mm": 0.069,
+      "ok": true
+    },
+    {
+      "part": "j2_strainwave",
+      "fusion_volume_cm3": 125.9841,
+      "fusion_com_cm": [
+        0.0,
+        -6.4173,
+        28.0
+      ],
+      "expected_volume_cm3": 126.0749,
+      "expected_com_cm": [
+        0.0048,
+        -6.4189,
+        27.9953
+      ],
+      "volume_error_pct": 0.072,
+      "com_error_mm": 0.048,
+      "ok": true
+    },
+    {
+      "part": "j2_support_bearing",
+      "fusion_volume_cm3": 4.9009,
+      "fusion_com_cm": [
+        -0.0,
+        6.3,
+        28.0
+      ],
+      "expected_volume_cm3": 4.895,
+      "expected_com_cm": [
+        -0.0006,
+        6.3019,
+        27.9992
+      ],
+      "volume_error_pct": 0.12,
+      "com_error_mm": 0.019,
+      "ok": true
+    },
+    {
+      "part": "j2_output_flange",
+      "fusion_volume_cm3": 12.868,
+      "fusion_com_cm": [
+        -0.0,
+        -5.0,
+        28.0
+      ],
+      "expected_volume_cm3": 12.8466,
+      "expected_com_cm": [
+        0.0037,
+        -5.0002,
+        28.0081
+      ],
+      "volume_error_pct": 0.166,
+      "com_error_mm": 0.081,
+      "ok": true
+    },
+    {
+      "part": "j2_stub_axle",
+      "fusion_volume_cm3": 6.2832,
+      "fusion_com_cm": [
+        -0.0,
+        5.8,
+        28.0
+      ],
+      "expected_volume_cm3": 6.2777,
+      "expected_com_cm": [
+        -0.0021,
+        5.8006,
+        28.0002
+      ],
+      "volume_error_pct": 0.087,
+      "com_error_mm": 0.021,
+      "ok": true
+    },
+    {
+      "part": "upper_arm_plates",
+      "fusion_volume_cm3": 230.2338,
+      "fusion_com_cm": [
+        -0.0,
+        -0.3832,
+        40.826
+      ],
+      "expected_volume_cm3": 230.081,
+      "expected_com_cm": [
+        0.0004,
+        -0.3686,
+        40.8327
+      ],
+      "volume_error_pct": 0.066,
+      "com_error_mm": 0.146,
+      "ok": true
+    },
+    {
+      "part": "upper_arm_spacers",
+      "fusion_volume_cm3": 33.7784,
+      "fusion_com_cm": [
+        -0.0,
+        0.0,
+        41.25
+      ],
+      "expected_volume_cm3": 33.806,
+      "expected_com_cm": [
+        -0.0005,
+        0.0049,
+        41.2511
+      ],
+      "volume_error_pct": 0.082,
+      "com_error_mm": 0.049,
+      "ok": true
+    },
+    {
+      "part": "j3_motor_bracket",
+      "fusion_volume_cm3": 37.3369,
+      "fusion_com_cm": [
+        -0.0,
+        8.3716,
+        37.0
+      ],
+      "expected_volume_cm3": 37.3389,
+      "expected_com_cm": [
+        0.0055,
+        8.3715,
+        37.0003
+      ],
+      "volume_error_pct": 0.005,
+      "com_error_mm": 0.055,
+      "ok": true
+    },
+    {
+      "part": "j3_motor",
+      "fusion_volume_cm3": 301.3992,
+      "fusion_com_cm": [
+        -0.0,
+        13.9525,
+        37.0
+      ],
+      "expected_volume_cm3": 301.3974,
+      "expected_com_cm": [
+        0.0006,
+        13.9518,
+        37.0034
+      ],
+      "volume_error_pct": 0.001,
+      "com_error_mm": 0.034,
+      "ok": true
+    },
+    {
+      "part": "j3_belt_drive",
+      "fusion_volume_cm3": 36.7795,
+      "fusion_com_cm": [
+        -0.0,
+        7.2276,
+        46.9844
+      ],
+      "expected_volume_cm3": 36.6583,
+      "expected_com_cm": [
+        -0.0025,
+        7.2271,
+        46.9977
+      ],
+      "volume_error_pct": 0.331,
+      "com_error_mm": 0.133,
+      "ok": true
+    },
+    {
+      "part": "j3_strainwave",
+      "fusion_volume_cm3": 71.6464,
+      "fusion_com_cm": [
+        -0.0,
+        4.796,
+        56.0
+      ],
+      "expected_volume_cm3": 71.7006,
+      "expected_com_cm": [
+        -0.0115,
+        4.7957,
+        56.0006
+      ],
+      "volume_error_pct": 0.076,
+      "com_error_mm": 0.115,
+      "ok": true
+    },
+    {
+      "part": "j3_support_bearing",
+      "fusion_volume_cm3": 2.9405,
+      "fusion_com_cm": [
+        -0.0,
+        -4.5,
+        56.0
+      ],
+      "expected_volume_cm3": 2.9474,
+      "expected_com_cm": [
+        -0.0021,
+        -4.4996,
+        55.9996
+      ],
+      "volume_error_pct": 0.233,
+      "com_error_mm": 0.021,
+      "ok": true
+    },
+    {
+      "part": "j3_output_flange",
+      "fusion_volume_cm3": 11.3097,
+      "fusion_com_cm": [
+        -0.0,
+        3.8,
+        56.0
+      ],
+      "expected_volume_cm3": 11.3182,
+      "expected_com_cm": [
+        0.0045,
+        3.7997,
+        56.0007
+      ],
+      "volume_error_pct": 0.075,
+      "com_error_mm": 0.045,
+      "ok": true
+    },
+    {
+      "part": "j3_stub_axle",
+      "fusion_volume_cm3": 3.7699,
+      "fusion_com_cm": [
+        -0.0,
+        -4.2,
+        56.0
+      ],
+      "expected_volume_cm3": 3.7684,
+      "expected_com_cm": [
+        0.0008,
+        -4.1991,
+        55.9992
+      ],
+      "volume_error_pct": 0.04,
+      "com_error_mm": 0.009,
+      "ok": true
+    },
+    {
+      "part": "elbow_housing",
+      "fusion_volume_cm3": 260.8415,
+      "fusion_com_cm": [
+        0.4174,
+        -0.0,
+        54.4552
+      ],
+      "expected_volume_cm3": 261.223,
+      "expected_com_cm": [
+        0.4114,
+        0.0145,
+        54.4452
+      ],
+      "volume_error_pct": 0.146,
+      "com_error_mm": 0.145,
+      "ok": true
+    },
+    {
+      "part": "j4_bearings",
+      "fusion_volume_cm3": 12.1391,
+      "fusion_com_cm": [
+        4.8,
+        -0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 12.135,
+      "expected_com_cm": [
+        4.8064,
+        0.0009,
+        56.0025
+      ],
+      "volume_error_pct": 0.034,
+      "com_error_mm": 0.064,
+      "ok": true
+    },
+    {
+      "part": "j4_servo",
+      "fusion_volume_cm3": 40.242,
+      "fusion_com_cm": [
+        -2.8894,
+        0.0,
+        50.3727
+      ],
+      "expected_volume_cm3": 40.2419,
+      "expected_com_cm": [
+        -2.8909,
+        -0.0019,
+        50.3755
+      ],
+      "volume_error_pct": 0.0,
+      "com_error_mm": 0.028,
+      "ok": true
+    },
+    {
+      "part": "j4_belt",
+      "fusion_volume_cm3": 1.4154,
+      "fusion_com_cm": [
+        -0.8,
+        -0.0,
+        55.0237
+      ],
+      "expected_volume_cm3": 1.4119,
+      "expected_com_cm": [
+        -0.8006,
+        0.0097,
+        55.0
+      ],
+      "volume_error_pct": 0.246,
+      "com_error_mm": 0.237,
+      "ok": true
+    },
+    {
+      "part": "forearm_tube",
+      "fusion_volume_cm3": 70.6858,
+      "fusion_com_cm": [
+        10.8,
+        0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 70.3546,
+      "expected_com_cm": [
+        10.7698,
+        0.0093,
+        55.9988
+      ],
+      "volume_error_pct": 0.471,
+      "com_error_mm": 0.302,
+      "ok": true
+    },
+    {
+      "part": "j4_driven_pulley",
+      "fusion_volume_cm3": 6.7843,
+      "fusion_com_cm": [
+        -0.8,
+        0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 6.7537,
+      "expected_com_cm": [
+        -0.799,
+        0.0061,
+        55.9991
+      ],
+      "volume_error_pct": 0.453,
+      "com_error_mm": 0.061,
+      "ok": true
+    },
+    {
+      "part": "wrist_fork",
+      "fusion_volume_cm3": 96.582,
+      "fusion_com_cm": [
+        26.7845,
+        0.0162,
+        55.8666
+      ],
+      "expected_volume_cm3": 96.4823,
+      "expected_com_cm": [
+        26.8192,
+        0.0172,
+        55.8678
+      ],
+      "volume_error_pct": 0.103,
+      "com_error_mm": 0.347,
+      "ok": true
+    },
+    {
+      "part": "j5_bearings",
+      "fusion_volume_cm3": 2.0499,
+      "fusion_com_cm": [
+        32.0,
+        -0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 2.0499,
+      "expected_com_cm": [
+        32.0023,
+        0.0056,
+        56.0002
+      ],
+      "volume_error_pct": 0.001,
+      "com_error_mm": 0.056,
+      "ok": true
+    },
+    {
+      "part": "j5_servo",
+      "fusion_volume_cm3": 40.0331,
+      "fusion_com_cm": [
+        27.6816,
+        0.3063,
+        56.0
+      ],
+      "expected_volume_cm3": 40.0356,
+      "expected_com_cm": [
+        27.6792,
+        0.3098,
+        56.0023
+      ],
+      "volume_error_pct": 0.006,
+      "com_error_mm": 0.035,
+      "ok": true
+    },
+    {
+      "part": "j5_axles",
+      "fusion_volume_cm3": 2.9845,
+      "fusion_com_cm": [
+        32.0,
+        0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 2.9842,
+      "expected_com_cm": [
+        31.9995,
+        -0.001,
+        56.0002
+      ],
+      "volume_error_pct": 0.01,
+      "com_error_mm": 0.01,
+      "ok": true
+    },
+    {
+      "part": "j5_gear",
+      "fusion_volume_cm3": 10.1523,
+      "fusion_com_cm": [
+        32.0,
+        2.3,
+        56.0
+      ],
+      "expected_volume_cm3": 10.1376,
+      "expected_com_cm": [
+        32.0066,
+        2.299,
+        56.0028
+      ],
+      "volume_error_pct": 0.145,
+      "com_error_mm": 0.066,
+      "ok": true
+    },
+    {
+      "part": "wrist_housing",
+      "fusion_volume_cm3": 80.0111,
+      "fusion_com_cm": [
+        35.172,
+        0.0,
+        56.633
+      ],
+      "expected_volume_cm3": 80.0613,
+      "expected_com_cm": [
+        35.1723,
+        0.0079,
+        56.642
+      ],
+      "volume_error_pct": 0.063,
+      "com_error_mm": 0.09,
+      "ok": true
+    },
+    {
+      "part": "j6_bearings",
+      "fusion_volume_cm3": 2.7567,
+      "fusion_com_cm": [
+        39.4,
+        -0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 2.7515,
+      "expected_com_cm": [
+        39.3991,
+        -0.0,
+        56.0011
+      ],
+      "volume_error_pct": 0.191,
+      "com_error_mm": 0.011,
+      "ok": true
+    },
+    {
+      "part": "j6_servo",
+      "fusion_volume_cm3": 39.107,
+      "fusion_com_cm": [
+        35.75,
+        0.0,
+        57.16
+      ],
+      "expected_volume_cm3": 39.107,
+      "expected_com_cm": [
+        35.7485,
+        0.0007,
+        57.1538
+      ],
+      "volume_error_pct": 0.0,
+      "com_error_mm": 0.062,
+      "ok": true
+    },
+    {
+      "part": "wrist_camera",
+      "fusion_volume_cm3": 44.2725,
+      "fusion_com_cm": [
+        35.2945,
+        0.0,
+        63.0758
+      ],
+      "expected_volume_cm3": 44.2043,
+      "expected_com_cm": [
+        35.2955,
+        0.0001,
+        63.0799
+      ],
+      "volume_error_pct": 0.154,
+      "com_error_mm": 0.041,
+      "ok": true
+    },
+    {
+      "part": "j6_output",
+      "fusion_volume_cm3": 7.0686,
+      "fusion_com_cm": [
+        38.94,
+        0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 7.05,
+      "expected_com_cm": [
+        38.9395,
+        0.0007,
+        55.9988
+      ],
+      "volume_error_pct": 0.264,
+      "com_error_mm": 0.012,
+      "ok": true
+    },
+    {
+      "part": "tool_flange",
+      "fusion_volume_cm3": 7.1759,
+      "fusion_com_cm": [
+        41.15,
+        -0.0434,
+        56.0
+      ],
+      "expected_volume_cm3": 7.1565,
+      "expected_com_cm": [
+        41.1498,
+        -0.0408,
+        55.9987
+      ],
+      "volume_error_pct": 0.272,
+      "com_error_mm": 0.026,
+      "ok": true
+    },
+    {
+      "part": "gripper_adapter",
+      "fusion_volume_cm3": 16.9646,
+      "fusion_com_cm": [
+        41.8,
+        0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 16.9739,
+      "expected_com_cm": [
+        41.7997,
+        -0.0019,
+        55.995
+      ],
+      "volume_error_pct": 0.055,
+      "com_error_mm": 0.05,
+      "ok": true
+    },
+    {
+      "part": "gripper_housing",
+      "fusion_volume_cm3": 60.3311,
+      "fusion_com_cm": [
+        45.0963,
+        0.0,
+        54.4063
+      ],
+      "expected_volume_cm3": 60.4837,
+      "expected_com_cm": [
+        45.1169,
+        -0.0055,
+        54.3983
+      ],
+      "volume_error_pct": 0.252,
+      "com_error_mm": 0.206,
+      "ok": true
+    },
+    {
+      "part": "gripper_cover",
+      "fusion_volume_cm3": 33.7407,
+      "fusion_com_cm": [
+        47.3,
+        0.0,
+        58.8496
+      ],
+      "expected_volume_cm3": 33.6414,
+      "expected_com_cm": [
+        47.3608,
+        0.0033,
+        58.8418
+      ],
+      "volume_error_pct": 0.295,
+      "com_error_mm": 0.608,
+      "ok": true
+    },
+    {
+      "part": "servo_mount",
+      "fusion_volume_cm3": 9.6189,
+      "fusion_com_cm": [
+        44.9412,
+        -1.1631,
+        54.1753
+      ],
+      "expected_volume_cm3": 9.6194,
+      "expected_com_cm": [
+        44.9415,
+        -1.1571,
+        54.1752
+      ],
+      "volume_error_pct": 0.005,
+      "com_error_mm": 0.06,
+      "ok": true
+    },
+    {
+      "part": "gripper_servo",
+      "fusion_volume_cm3": 36.6795,
+      "fusion_com_cm": [
+        44.95,
+        -2.1,
+        55.51
+      ],
+      "expected_volume_cm3": 36.6795,
+      "expected_com_cm": [
+        44.954,
+        -2.1008,
+        55.5106
+      ],
+      "volume_error_pct": 0.0,
+      "com_error_mm": 0.04,
+      "ok": true
+    },
+    {
+      "part": "spool",
+      "fusion_volume_cm3": 0.8053,
+      "fusion_com_cm": [
+        46.1,
+        0.0996,
+        55.51
+      ],
+      "expected_volume_cm3": 0.8069,
+      "expected_com_cm": [
+        46.1003,
+        0.1005,
+        55.5102
+      ],
+      "volume_error_pct": 0.196,
+      "com_error_mm": 0.009,
+      "ok": true
+    },
+    {
+      "part": "guide_rods",
+      "fusion_volume_cm3": 2.0358,
+      "fusion_com_cm": [
+        47.3,
+        -0.0,
+        56.8034
+      ],
+      "expected_volume_cm3": 2.0371,
+      "expected_com_cm": [
+        47.2964,
+        0.001,
+        56.8036
+      ],
+      "volume_error_pct": 0.066,
+      "com_error_mm": 0.036,
+      "ok": true
+    },
+    {
+      "part": "tendon_carriage",
+      "fusion_volume_cm3": 26.7823,
+      "fusion_com_cm": [
+        50.5399,
+        -0.0,
+        56.0053
+      ],
+      "expected_volume_cm3": 26.7966,
+      "expected_com_cm": [
+        50.5404,
+        -0.005,
+        55.9973
+      ],
+      "volume_error_pct": 0.053,
+      "com_error_mm": 0.08,
+      "ok": true
+    },
+    {
+      "part": "hand_cable",
+      "fusion_volume_cm3": 0.1434,
+      "fusion_com_cm": [
+        46.6686,
+        0.0,
+        55.6523
+      ],
+      "expected_volume_cm3": 0.1433,
+      "expected_com_cm": [
+        46.6622,
+        0.0,
+        55.6487
+      ],
+      "volume_error_pct": 0.048,
+      "com_error_mm": 0.064,
+      "ok": true
+    },
+    {
+      "part": "series_springs",
+      "fusion_volume_cm3": 0.2183,
+      "fusion_com_cm": [
+        51.3407,
+        0.0,
+        56.0052
+      ],
+      "expected_volume_cm3": 0.218,
+      "expected_com_cm": [
+        51.3408,
+        0.0025,
+        56.0102
+      ],
+      "volume_error_pct": 0.156,
+      "com_error_mm": 0.05,
+      "ok": true
+    },
+    {
+      "part": "tendons_palm",
+      "fusion_volume_cm3": 0.0861,
+      "fusion_com_cm": [
+        53.0746,
+        -0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 0.086,
+      "expected_com_cm": [
+        53.073,
+        0.0013,
+        55.997
+      ],
+      "volume_error_pct": 0.134,
+      "com_error_mm": 0.03,
+      "ok": true
+    },
+    {
+      "part": "palm",
+      "fusion_volume_cm3": 61.0194,
+      "fusion_com_cm": [
+        52.6373,
+        -0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 60.9804,
+      "expected_com_cm": [
+        52.6331,
+        0.007,
+        55.9961
+      ],
+      "volume_error_pct": 0.064,
+      "com_error_mm": 0.07,
+      "ok": true
+    },
+    {
+      "part": "palm_vacuum_port",
+      "fusion_volume_cm3": 3.7171,
+      "fusion_com_cm": [
+        47.0525,
+        -0.0,
+        50.4817
+      ],
+      "expected_volume_cm3": 3.7132,
+      "expected_com_cm": [
+        47.0554,
+        -0.0,
+        50.4824
+      ],
+      "volume_error_pct": 0.105,
+      "com_error_mm": 0.029,
+      "ok": true
+    },
+    {
+      "part": "suction_cup",
+      "fusion_volume_cm3": 18.1569,
+      "fusion_com_cm": [
+        56.8113,
+        0.0,
+        56.0
+      ],
+      "expected_volume_cm3": 18.1532,
+      "expected_com_cm": [
+        56.8156,
+        0.0036,
+        55.9997
+      ],
+      "volume_error_pct": 0.02,
+      "com_error_mm": 0.043,
+      "ok": true
+    },
+    {
+      "part": "finger1_base",
+      "fusion_volume_cm3": 10.6391,
+      "fusion_com_cm": [
+        55.0773,
+        -0.0,
+        62.33
+      ],
+      "expected_volume_cm3": 10.6263,
+      "expected_com_cm": [
+        55.0773,
+        -0.0016,
+        62.3333
+      ],
+      "volume_error_pct": 0.121,
+      "com_error_mm": 0.033,
+      "ok": true
+    },
+    {
+      "part": "finger1_springs1",
+      "fusion_volume_cm3": 0.0944,
+      "fusion_com_cm": [
+        53.5892,
+        -0.0,
+        60.2471
+      ],
+      "expected_volume_cm3": 0.0941,
+      "expected_com_cm": [
+        53.5887,
+        0.0088,
+        60.2472
+      ],
+      "volume_error_pct": 0.295,
+      "com_error_mm": 0.088,
+      "ok": true
+    },
+    {
+      "part": "finger1_middle",
+      "fusion_volume_cm3": 8.242,
+      "fusion_com_cm": [
+        57.6339,
+        0.0,
+        66.0004
+      ],
+      "expected_volume_cm3": 8.2709,
+      "expected_com_cm": [
+        57.6332,
+        0.0027,
+        65.9975
+      ],
+      "volume_error_pct": 0.35,
+      "com_error_mm": 0.029,
+      "ok": true
+    },
+    {
+      "part": "finger1_springs2",
+      "fusion_volume_cm3": 0.0966,
+      "fusion_com_cm": [
+        56.4324,
+        -0.0,
+        64.3206
+      ],
+      "expected_volume_cm3": 0.0972,
+      "expected_com_cm": [
+        56.4339,
+        -0.0065,
+        64.3222
+      ],
+      "volume_error_pct": 0.659,
+      "com_error_mm": 0.065,
+      "ok": true
+    },
+    {
+      "part": "finger1_tip",
+      "fusion_volume_cm3": 5.9855,
+      "fusion_com_cm": [
+        59.6194,
+        0.0,
+        68.7734
+      ],
+      "expected_volume_cm3": 5.9908,
+      "expected_com_cm": [
+        59.6216,
+        -0.0003,
+        68.7735
+      ],
+      "volume_error_pct": 0.088,
+      "com_error_mm": 0.022,
+      "ok": true
+    },
+    {
+      "part": "finger1_springs3",
+      "fusion_volume_cm3": 0.0966,
+      "fusion_com_cm": [
+        58.7267,
+        0.0,
+        67.5972
+      ],
+      "expected_volume_cm3": 0.0969,
+      "expected_com_cm": [
+        58.7249,
+        -0.0052,
+        67.5973
+      ],
+      "volume_error_pct": 0.351,
+      "com_error_mm": 0.052,
+      "ok": true
+    },
+    {
+      "part": "finger2_base",
+      "fusion_volume_cm3": 10.6391,
+      "fusion_com_cm": [
+        55.0773,
+        -6.0202,
+        57.9561
+      ],
+      "expected_volume_cm3": 10.6983,
+      "expected_com_cm": [
+        55.0782,
+        -6.0175,
+        57.9541
+      ],
+      "volume_error_pct": 0.553,
+      "com_error_mm": 0.027,
+      "ok": true
+    },
+    {
+      "part": "finger2_springs1",
+      "fusion_volume_cm3": 0.0944,
+      "fusion_com_cm": [
+        53.5892,
+        -4.0392,
+        57.3124
+      ],
+      "expected_volume_cm3": 0.0941,
+      "expected_com_cm": [
+        53.5897,
+        -4.0448,
+        57.3038
+      ],
+      "volume_error_pct": 0.297,
+      "com_error_mm": 0.086,
+      "ok": true
+    },
+    {
+      "part": "finger2_middle",
+      "fusion_volume_cm3": 8.242,
+      "fusion_com_cm": [
+        57.6339,
+        -9.5109,
+        59.0903
+      ],
+      "expected_volume_cm3": 8.2546,
+      "expected_com_cm": [
+        57.6337,
+        -9.511,
+        59.0905
+      ],
+      "volume_error_pct": 0.153,
+      "com_error_mm": 0.002,
+      "ok": true
+    },
+    {
+      "part": "finger2_springs2",
+      "fusion_volume_cm3": 0.0965,
+      "fusion_com_cm": [
+        56.4325,
+        -7.9132,
+        58.5714
+      ],
+      "expected_volume_cm3": 0.0961,
+      "expected_com_cm": [
+        56.4298,
+        -7.9178,
+        58.563
+      ],
+      "volume_error_pct": 0.416,
+      "com_error_mm": 0.084,
+      "ok": true
+    },
+    {
+      "part": "finger2_tip",
+      "fusion_volume_cm3": 5.9855,
+      "fusion_com_cm": [
+        59.6194,
+        -12.1482,
+        59.9472
+      ],
+      "expected_volume_cm3": 5.9726,
+      "expected_com_cm": [
+        59.6222,
+        -12.1514,
+        59.9488
+      ],
+      "volume_error_pct": 0.217,
+      "com_error_mm": 0.032,
+      "ok": true
+    },
+    {
+      "part": "finger2_springs3",
+      "fusion_volume_cm3": 0.0965,
+      "fusion_com_cm": [
+        58.7268,
+        -11.0296,
+        59.5838
+      ],
+      "expected_volume_cm3": 0.0972,
+      "expected_com_cm": [
+        58.7283,
+        -11.0274,
+        59.5848
+      ],
+      "volume_error_pct": 0.704,
+      "com_error_mm": 0.022,
+      "ok": true
+    },
+    {
+      "part": "finger3_base",
+      "fusion_volume_cm3": 10.6391,
+      "fusion_com_cm": [
+        55.0773,
+        -3.7207,
+        50.8789
+      ],
+      "expected_volume_cm3": 10.6731,
+      "expected_com_cm": [
+        55.0799,
+        -3.723,
+        50.8774
+      ],
+      "volume_error_pct": 0.318,
+      "com_error_mm": 0.026,
+      "ok": true
+    },
+    {
+      "part": "finger3_springs1",
+      "fusion_volume_cm3": 0.0944,
+      "fusion_com_cm": [
+        53.5892,
+        -2.4964,
+        52.564
+      ],
+      "expected_volume_cm3": 0.0938,
+      "expected_com_cm": [
+        53.5914,
+        -2.4957,
+        52.5665
+      ],
+      "volume_error_pct": 0.627,
+      "com_error_mm": 0.025,
+      "ok": true
+    },
+    {
+      "part": "finger3_middle",
+      "fusion_volume_cm3": 8.242,
+      "fusion_com_cm": [
+        57.6339,
+        -5.8781,
+        47.9095
+      ],
+      "expected_volume_cm3": 8.2586,
+      "expected_com_cm": [
+        57.6319,
+        -5.8794,
+        47.9126
+      ],
+      "volume_error_pct": 0.201,
+      "com_error_mm": 0.031,
+      "ok": true
+    },
+    {
+      "part": "finger3_springs2",
+      "fusion_volume_cm3": 0.0965,
+      "fusion_com_cm": [
+        56.4324,
+        -4.8908,
+        49.2685
+      ],
+      "expected_volume_cm3": 0.0971,
+      "expected_com_cm": [
+        56.4332,
+        -4.897,
+        49.2668
+      ],
+      "volume_error_pct": 0.57,
+      "com_error_mm": 0.062,
+      "ok": true
+    },
+    {
+      "part": "finger3_tip",
+      "fusion_volume_cm3": 5.9855,
+      "fusion_com_cm": [
+        59.6194,
+        -7.508,
+        45.6661
+      ],
+      "expected_volume_cm3": 5.9636,
+      "expected_com_cm": [
+        59.6198,
+        -7.5104,
+        45.6654
+      ],
+      "volume_error_pct": 0.368,
+      "com_error_mm": 0.024,
+      "ok": true
+    },
+    {
+      "part": "finger3_springs3",
+      "fusion_volume_cm3": 0.0965,
+      "fusion_com_cm": [
+        58.7267,
+        -6.8167,
+        46.6176
+      ],
+      "expected_volume_cm3": 0.0961,
+      "expected_com_cm": [
+        58.7279,
+        -6.8145,
+        46.6147
+      ],
+      "volume_error_pct": 0.464,
+      "com_error_mm": 0.029,
+      "ok": true
+    },
+    {
+      "part": "finger4_base",
+      "fusion_volume_cm3": 10.6391,
+      "fusion_com_cm": [
+        55.0773,
+        3.7207,
+        50.8789
+      ],
+      "expected_volume_cm3": 10.6273,
+      "expected_com_cm": [
+        55.0746,
+        3.7186,
+        50.8861
+      ],
+      "volume_error_pct": 0.111,
+      "com_error_mm": 0.072,
+      "ok": true
+    },
+    {
+      "part": "finger4_springs1",
+      "fusion_volume_cm3": 0.0944,
+      "fusion_com_cm": [
+        53.5892,
+        2.4964,
+        52.564
+      ],
+      "expected_volume_cm3": 0.0937,
+      "expected_com_cm": [
+        53.5897,
+        2.5005,
+        52.5671
+      ],
+      "volume_error_pct": 0.735,
+      "com_error_mm": 0.041,
+      "ok": true
+    },
+    {
+      "part": "finger4_middle",
+      "fusion_volume_cm3": 8.242,
+      "fusion_com_cm": [
+        57.6339,
+        5.8781,
+        47.9095
+      ],
+      "expected_volume_cm3": 8.2246,
+      "expected_com_cm": [
+        57.6351,
+        5.8776,
+        47.9097
+      ],
+      "volume_error_pct": 0.211,
+      "com_error_mm": 0.012,
+      "ok": true
+    },
+    {
+      "part": "finger4_springs2",
+      "fusion_volume_cm3": 0.0965,
+      "fusion_com_cm": [
+        56.4324,
+        4.8908,
+        49.2685
+      ],
+      "expected_volume_cm3": 0.0976,
+      "expected_com_cm": [
+        56.4324,
+        4.8793,
+        49.2567
+      ],
+      "volume_error_pct": 1.093,
+      "com_error_mm": 0.118,
+      "ok": true
+    },
+    {
+      "part": "finger4_tip",
+      "fusion_volume_cm3": 5.9855,
+      "fusion_com_cm": [
+        59.6194,
+        7.508,
+        45.6661
+      ],
+      "expected_volume_cm3": 6.0019,
+      "expected_com_cm": [
+        59.6177,
+        7.5069,
+        45.6665
+      ],
+      "volume_error_pct": 0.272,
+      "com_error_mm": 0.017,
+      "ok": true
+    },
+    {
+      "part": "finger4_springs3",
+      "fusion_volume_cm3": 0.0965,
+      "fusion_com_cm": [
+        58.7267,
+        6.8167,
+        46.6176
+      ],
+      "expected_volume_cm3": 0.0976,
+      "expected_com_cm": [
+        58.7264,
+        6.8143,
+        46.6205
+      ],
+      "volume_error_pct": 1.086,
+      "com_error_mm": 0.029,
+      "ok": true
+    },
+    {
+      "part": "finger5_base",
+      "fusion_volume_cm3": 10.6391,
+      "fusion_com_cm": [
+        55.0773,
+        6.0202,
+        57.9561
+      ],
+      "expected_volume_cm3": 10.7026,
+      "expected_com_cm": [
+        55.0752,
+        6.0181,
+        57.9567
+      ],
+      "volume_error_pct": 0.593,
+      "com_error_mm": 0.021,
+      "ok": true
+    },
+    {
+      "part": "finger5_springs1",
+      "fusion_volume_cm3": 0.0944,
+      "fusion_com_cm": [
+        53.5892,
+        4.0392,
+        57.3124
+      ],
+      "expected_volume_cm3": 0.0946,
+      "expected_com_cm": [
+        53.5915,
+        4.037,
+        57.315
+      ],
+      "volume_error_pct": 0.233,
+      "com_error_mm": 0.026,
+      "ok": true
+    },
+    {
+      "part": "finger5_middle",
+      "fusion_volume_cm3": 8.242,
+      "fusion_com_cm": [
+        57.6339,
+        9.5109,
+        59.0903
+      ],
+      "expected_volume_cm3": 8.2303,
+      "expected_com_cm": [
+        57.6359,
+        9.512,
+        59.0894
+      ],
+      "volume_error_pct": 0.142,
+      "com_error_mm": 0.02,
+      "ok": true
+    },
+    {
+      "part": "finger5_springs2",
+      "fusion_volume_cm3": 0.0965,
+      "fusion_com_cm": [
+        56.4325,
+        7.9132,
+        58.5714
+      ],
+      "expected_volume_cm3": 0.0961,
+      "expected_com_cm": [
+        56.4342,
+        7.9101,
+        58.5765
+      ],
+      "volume_error_pct": 0.416,
+      "com_error_mm": 0.051,
+      "ok": true
+    },
+    {
+      "part": "finger5_tip",
+      "fusion_volume_cm3": 5.9855,
+      "fusion_com_cm": [
+        59.6194,
+        12.1482,
+        59.9472
+      ],
+      "expected_volume_cm3": 5.9851,
+      "expected_com_cm": [
+        59.6174,
+        12.1472,
+        59.947
+      ],
+      "volume_error_pct": 0.007,
+      "com_error_mm": 0.02,
+      "ok": true
+    },
+    {
+      "part": "finger5_springs3",
+      "fusion_volume_cm3": 0.0965,
+      "fusion_com_cm": [
+        58.7268,
+        11.0296,
+        59.5838
+      ],
+      "expected_volume_cm3": 0.0965,
+      "expected_com_cm": [
+        58.7269,
+        11.0241,
+        59.6009
+      ],
+      "volume_error_pct": 0.017,
+      "com_error_mm": 0.171,
+      "ok": true
+    }
+  ]
+}
